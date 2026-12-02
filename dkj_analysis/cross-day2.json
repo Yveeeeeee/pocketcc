@@ -1,0 +1,698 @@
+{
+  "day": "DAY2",
+  "baselineMissing": 176,
+  "curMissing": 275,
+  "newMissingCount": 100,
+  "newC2SCount": 46,
+  "gapNewCmdCount": 13,
+  "newC2S": [
+    {
+      "cmd": 180,
+      "name": "BATCH_BUILD_ORDER",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": [
+        "ids",
+        "posList"
+      ],
+      "respFields": [
+        "finishNowNum",
+        "num",
+        "trainingNum"
+      ],
+      "pushFields": null
+    },
+    {
+      "cmd": 303,
+      "name": "GET_DAILY_QUEST_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 27,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 304,
+      "name": "GET_DAILY_QUEST_BOX_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 9,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 445,
+      "name": "ISLE_SWEEP",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 6,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 449,
+      "name": "ISLE_RESET",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 6,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 742,
+      "name": "LIMITED_TIME_OFFER_SCORE_FREE_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 750,
+      "name": "GET_TIMECARD_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 842,
+      "name": "GET_ACTIVITY_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 51,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 846,
+      "name": "GET_SHAREBOX_ACTIVITY_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 862,
+      "name": "HERO_RECRUIT",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 18,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 905,
+      "name": "GET_MARCH_TIME",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 147,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 917,
+      "name": "getBossInfo",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": [],
+      "respFields": [],
+      "pushFields": null
+    },
+    {
+      "cmd": 1020,
+      "name": "THRONE_KING_GIFT",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1021,
+      "name": "GetRefugee",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 24,
+      "reqFields": [],
+      "respFields": [
+        "points"
+      ],
+      "pushFields": null
+    },
+    {
+      "cmd": 1061,
+      "name": "RegisterSystemPush",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 15,
+      "reqFields": [
+        "id"
+      ],
+      "respFields": [],
+      "pushFields": null
+    },
+    {
+      "cmd": 1062,
+      "name": "UnregisterSystemPush",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": [
+        "id"
+      ],
+      "respFields": [],
+      "pushFields": null
+    },
+    {
+      "cmd": 1409,
+      "name": "ACTIVITY_RECHARGE_SCORE_SHOP_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1577,
+      "name": "ENIGMA_BEAST_BREEDING_MAIN_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1633,
+      "name": "Adventure_Reward",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1634,
+      "name": "Adventure_Sweep_Reward",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1642,
+      "name": "ACTIVITY_GET_SCORE_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 21,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1664,
+      "name": "ARENA_PVE_RECORD_LOG",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 9,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1731,
+      "name": "CROSS_ARENA_MAIN_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1733,
+      "name": "CROSS_ARENA_GET_CHALEENGE_LIST",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 120,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1734,
+      "name": "CROSS_ARENA_ATTACK",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 27,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1767,
+      "name": "HERO_USE_ACTIVE_SKILL",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1775,
+      "name": "ActivityMonthSignIn",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1777,
+      "name": "ACTIVITY_GET_ALL_SCORE_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 18,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 1802,
+      "name": "MONEY_TREE_CLICK_V1",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 3103,
+      "name": "ACTIVITY_GET_SINGLE_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 287,
+      "reqFields": [
+        "id"
+      ],
+      "respFields": [
+        "festivalIcon",
+        "extra2",
+        "atarget",
+        "timeType",
+        "para1",
+        "para2",
+        "para3",
+        "extra1",
+        "type",
+        "para4",
+        "para5",
+        "serverId",
+        "para6",
+        "id",
+        "type_para10"
+      ],
+      "pushFields": null
+    },
+    {
+      "cmd": 3140,
+      "name": "ACTIVITY_GET_ALL_TASK_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 18,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 3227,
+      "name": "NBATTLE_ARENA_PVE_NEW_MORE_ATTACK",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 3517,
+      "name": "RadarStrength",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 3630,
+      "name": "DECORATION_DRAW_ACTIVITY_DRAW",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 3963,
+      "name": "DECORATION_CONTENT_SHOP_GET_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 8,
+      "reqFields": [
+        "header",
+        "decorationContentShopGetInfo"
+      ],
+      "respFields": [
+        "header",
+        "decorationContentShopGetInfo"
+      ],
+      "pushFields": null
+    },
+    {
+      "cmd": 4203,
+      "name": "SHOPPING_CAR_BUY",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 4807,
+      "name": "ROLL_DISCOUNT_RECHARGE_SCORE_SHOP",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 3,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 6471,
+      "name": "ESCORT_TRUCK_REFRESH",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 24,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 6472,
+      "name": "ESCORT_TRUCK_ESCORT",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 10,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 6481,
+      "name": "ESCORT_TRUCK_GET_REWARD",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 15,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 6485,
+      "name": "ESCORT_TRUCK_GET_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 8,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 7423,
+      "name": "MINE_CAVE_SHARE_HELP",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 12,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 7426,
+      "name": "MINE_CAVE_SHARE_GATHER",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 9628,
+      "name": "HAPPY_GO_BUILDING_DRAW",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 96,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 9708,
+      "name": "GET_ALL_AD_MONTH_CARD_REWARD",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    },
+    {
+      "cmd": 9881,
+      "name": "GOLD_BRICK_GET_ONCE_TOKEN",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2,
+      "reqFields": null,
+      "respFields": null,
+      "pushFields": null
+    }
+  ],
+  "gapMatched": [
+    {
+      "key": "helpRefugee",
+      "label": "自动拯救难民",
+      "cmds": [
+        1021
+      ]
+    },
+    {
+      "key": "weekCard",
+      "label": "周卡奖励",
+      "cmds": [
+        750
+      ]
+    },
+    {
+      "key": "monthlyCard",
+      "label": "月卡奖励",
+      "cmds": [
+        9708
+      ]
+    },
+    {
+      "key": "goldBrickLoginGift",
+      "label": "金砖登录有礼",
+      "cmds": [
+        9881
+      ]
+    },
+    {
+      "key": "limitScore",
+      "label": "特惠礼包",
+      "cmds": [
+        742
+      ]
+    },
+    {
+      "key": "arenaPve",
+      "label": "沙盘演习",
+      "cmds": [
+        1664,
+        3227
+      ]
+    },
+    {
+      "key": "adventure",
+      "label": "远征行动",
+      "cmds": [
+        1633,
+        1634
+      ]
+    },
+    {
+      "key": "crossPvp",
+      "label": "跨战区演习",
+      "cmds": [
+        1731,
+        1733,
+        1734
+      ]
+    },
+    {
+      "key": "island",
+      "label": "岛屿作战",
+      "cmds": [
+        445,
+        449
+      ]
+    },
+    {
+      "key": "dailyQuest",
+      "label": "悬赏任务",
+      "cmds": [
+        303,
+        304
+      ]
+    },
+    {
+      "key": "shareBox",
+      "label": "天降宝箱",
+      "cmds": [
+        846
+      ]
+    },
+    {
+      "key": "recruit",
+      "label": "英雄招募",
+      "cmds": [
+        862
+      ]
+    },
+    {
+      "key": "beastAttrView",
+      "label": "宠物属性透视",
+      "cmds": [
+        1577
+      ]
+    }
+  ]
+}

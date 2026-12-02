@@ -146,13 +146,13 @@ function renderGroupCard(node) {
           }
         }
         return (
-          `<label class="pc-row"><span>${ch.label || (f && f.label) || ch.id}</span>` +
+          `<label class="pc-row"><span class="${ch.isNew ? 'pc-new' : ''}">${ch.label || (f && f.label) || ch.id}</span>` +
           `<span class="pc-fval" data-fid="${ch.id}" data-fkey="${fd ? fd.key : ''}">${val}</span>` +
           `<input type="checkbox" class="pc-en" data-id="${ch.id}" ${c.enabled ? 'checked' : ''}></label>`
         );
       }
       const head =
-        `<label class="pc-row"><span>${ch.label || (f && f.label) || ch.id}</span>` +
+        `<label class="pc-row"><span class="${ch.isNew ? 'pc-new' : ''}">${ch.label || (f && f.label) || ch.id}</span>` +
         `<input type="checkbox" class="pc-en" data-id="${ch.id}" ${c.enabled ? 'checked' : ''}></label>`;
       // 组内子项一般只出 checkbox；若个别子项声明了 showFields，则紧随其开关行展开该功能的详细字段（通用备用能力），
       //   number/checkbox 控件由 wirePanel 的全局面板委托统一接好（按 data-id 定位功能），无需在此单独绑定
@@ -181,7 +181,7 @@ function renderFeatureCard(node) {
   const expandable = !!node.showFields && !!f;
   const label = node.label || (f && f.label) || fid;
   const chk = `<input type="checkbox" class="pc-en" data-id="${fid}" aria-label="启用 ${escAttr(label)}" ${c.enabled ? 'checked' : ''}>`;
-  const head = cardHead(label, chk, expandable);
+  const head = cardHead(label, chk, expandable, node.isNew);
   if (!expandable) return `<div class="pc-sec" data-fid="${fid}">${head}</div>`;
   const fields = buildFieldsHTML(fid, f);
   return (

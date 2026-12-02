@@ -10,12 +10,13 @@ import { getTypeModule } from './field-types/index.js';
  * @param {string} label 标题文本
  * @param {string} chkHTML checkbox 片段
  * @param {boolean} expandable 是否可展开（否则箭头隐藏）
+ * @param {boolean} [isNew] 本次补全的新增功能：标题加 pc-new 类，醒目色 + 「新」角标
  * @returns {string}
  */
-export function cardHead(label, chkHTML, expandable) {
+export function cardHead(label, chkHTML, expandable, isNew) {
   const title =
     `<span class="pc-chev${expandable ? '' : ' invisible'}">▶</span>` +
-    `<span class="pc-sec-title">${label}</span>`;
+    `<span class="pc-sec-title${isNew ? ' pc-new' : ''}">${label}</span>`;
   // 可展开卡片的标题做成真实 button（键盘 Enter/Space 可折叠）；checkbox 作为兄弟节点不被包进按钮（交互元素不得嵌套）
   const toggle = expandable
     ? `<button type="button" class="pc-sec-toggle" aria-expanded="false">${title}</button>`

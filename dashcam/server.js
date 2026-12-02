@@ -495,6 +495,15 @@ function shutdown() {
 process.on('SIGINT', shutdown);
 process.on('SIGTERM', shutdown);
 
+// 跨天长跑兜底：单个请求内的异常已由各处 try/catch 吞掉，这里只拦「漏网的进程级异常」。
+// 只记录不退出——接收器挂掉会让整段录制数据无人接收，代价远高于留一条日志。
+process.on('uncaughtException', (e) => {
+  console.error('[dashcam] uncaughtException (kept alive):', e && e.stack ? e.stack : e);
+});
+process.on('unhandledRejection', (e) => {
+  console.error('[dashcam] unhandledRejection (kept alive):', e && e.stack ? e.stack : e);
+});
+
 server.listen(PORT, HOST, () => {
   console.log('[dashcam] listening http://' + HOST + ':' + PORT + '  ->  ' + OUT);
   console.log(

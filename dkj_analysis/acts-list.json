@@ -1,0 +1,342 @@
+[
+  {
+    "id": 57047013,
+    "type": 131,
+    "ui": "ActivityRecoveryShop",
+    "name": "activity_name_220424",
+    "p1": "2026-11-26-0-0-0",
+    "p2": "2026-12-2-23-59-59",
+    "today": 7,
+    "cond": "1|100"
+  },
+  {
+    "id": 83000183,
+    "type": 76,
+    "ui": "Vertical_signin",
+    "name": "activityname_83000181",
+    "p1": "2026-11-26-0-0-0",
+    "p2": "2026-12-2-23-59-59",
+    "today": 7,
+    "cond": "1|10"
+  },
+  {
+    "id": 10,
+    "type": 2,
+    "ui": "ActivityShareBox",
+    "name": "104548",
+    "p1": "2019-1-26-0-0-0",
+    "p2": "2029-1-30-23-59-59",
+    "today": 2868,
+    "cond": "1|2"
+  },
+  {
+    "id": 14,
+    "type": 2,
+    "ui": "ActivityShow",
+    "name": "104554",
+    "p1": "2019-2-15-0-0-0",
+    "p2": "2035-2-21-23-59-59",
+    "today": 2848,
+    "cond": "1|10"
+  },
+  {
+    "id": 260831001,
+    "type": 6,
+    "ui": "ActivityExchange2026",
+    "name": "activity_name_260831001",
+    "p1": "2026-9-10-0-0-0",
+    "p2": "2031-12-31-23-59-59",
+    "today": 84,
+    "cond": "1|5,44|1"
+  },
+  {
+    "id": 150,
+    "type": 1,
+    "ui": "ActivityWorldTreasure",
+    "name": "treasure_activity_001",
+    "p1": "2019-2-15-0-0-0",
+    "p2": "2035-2-21-23-59-59",
+    "today": 2848,
+    "cond": "1|5"
+  },
+  {
+    "id": 81200448,
+    "type": 102,
+    "ui": "Activity_general_daily_merge2",
+    "name": "activity_name_54200047",
+    "p1": "2026-11-30-0-0-0",
+    "p2": "2026-12-6-23-59-59",
+    "today": 3,
+    "cond": "1|80,29|1"
+  },
+  {
+    "id": 31,
+    "type": 1,
+    "ui": "ActivityDailyPurchace",
+    "name": "activityname_28",
+    "p1": "1",
+    "p2": "3",
+    "today": 1,
+    "cond": "1|5"
+  },
+  {
+    "id": 1697,
+    "type": 42,
+    "ui": "ActivityEaster",
+    "name": "activityname_1697",
+    "p1": "2026-11-26-0-0-0",
+    "p2": "2026-12-2-23-59-59",
+    "today": 7,
+    "cond": "1|15"
+  },
+  {
+    "id": 260824105,
+    "type": 6,
+    "ui": "ActivityExchange",
+    "name": "activityname_260121002",
+    "p1": "2026-11-27-0-0-0",
+    "p2": "2026-12-4-23-59-59",
+    "today": 6,
+    "cond": "1|10"
+  },
+  {
+    "id": 260824104,
+    "type": 339,
+    "ui": "ActAureole",
+    "name": "activity_name_79101250",
+    "p1": "2026-11-27-0-0-0",
+    "p2": "2026-12-3-23-59-59",
+    "today": 6,
+    "cond": "1|10"
+  },
+  {
+    "id": 79100187,
+    "type": 41,
+    "ui": "ActivityAllianceBP",
+    "name": "activity_30003_01",
+    "p1": "60",
+    "p2": "1",
+    "today": 2,
+    "cond": "1|4"
+  },
+  {
+    "id": 9397,
+    "type": 20,
+    "ui": "rechargeScoreShop",
+    "name": "activityname_107",
+    "p1": "2026-11-26-0-0-0",
+    "p2": "2026-12-2-23-59-59",
+    "today": 7,
+    "cond": "1|10"
+  },
+  {
+    "id": 58,
+    "type": 14,
+    "ui": "ActivityAirDrop",
+    "name": "activityname_58",
+    "p1": "2019-7-9-0-0-0",
+    "p2": "0",
+    "today": 2,
+    "cond": "1|15"
+  },
+  {
+    "id": 59,
+    "type": 1,
+    "ui": "ActivityRefugee",
+    "name": "activityname_59",
+    "p1": "2019-2-15-0-0-0",
+    "p2": "2035-2-21-23-59-59",
+    "today": 2848,
+    "cond": "1|21"
+  },
+  {
+    "id": 973000,
+    "type": 127,
+    "ui": "activity_center_UI",
+    "name": "activity_name_973000",
+    "p1": "2022-3-30-23-55-00",
+    "p2": "2029-12-30-23-59-59",
+    "today": 1709,
+    "cond": "1|15"
+  },
+  {
+    "id": 712,
+    "type": 83,
+    "ui": "OperationCenter",
+    "name": "activityname_700",
+    "p1": "2021-5-27-0-0-0",
+    "p2": "2029-6-2-23-59-59",
+    "today": 2016,
+    "cond": "1|10"
+  },
+  {
+    "id": 83100068,
+    "type": 127,
+    "ui": "activity_center_UI",
+    "name": "activity_name_973000",
+    "p1": "2022-3-30-23-55-00",
+    "p2": "2029-12-30-23-59-59",
+    "today": 1709,
+    "cond": null
+  },
+  {
+    "id": 859,
+    "type": 1,
+    "ui": "ActivityCalendar",
+    "name": "Event_calendar009",
+    "p1": "2020-2-22-0-0-0",
+    "p2": "2029-2-26-23-59-59",
+    "today": 2476,
+    "cond": null
+  },
+  {
+    "id": 81200447,
+    "type": 210,
+    "ui": "Activity_general_BP_merge2",
+    "name": "activity_name_54200046",
+    "p1": "2026-11-30-0-0-0",
+    "p2": "2026-12-6-23-59-59",
+    "today": 3,
+    "cond": "1|80,29|1"
+  },
+  {
+    "id": 81200446,
+    "type": 271,
+    "ui": "ActivityTitanBlessing",
+    "name": "equip_wish_01",
+    "p1": "2026-11-30-0-0-0",
+    "p2": "2026-12-6-23-59-59",
+    "today": 3,
+    "cond": "1|80,25|60000"
+  },
+  {
+    "id": 81200445,
+    "type": 181,
+    "ui": null,
+    "name": null,
+    "p1": "2026-11-30-0-0-0",
+    "p2": "2026-12-6-23-59-59",
+    "today": 3,
+    "cond": "1|15"
+  },
+  {
+    "id": 81100094,
+    "type": 185,
+    "ui": "ActivityCoupon",
+    "name": "double_coupon_11",
+    "p1": "2026-11-30-0-0-0",
+    "p2": "2026-12-3-23-59-59",
+    "today": 3,
+    "cond": "20|0-99999999999,21|1-100,22|1"
+  },
+  {
+    "id": 81200444,
+    "type": 177,
+    "ui": "building_extract_UI",
+    "name": "activity_name_20232141",
+    "p1": "2026-11-30-0-0-0",
+    "p2": "2026-12-6-23-59-59",
+    "today": 3,
+    "cond": "1|15"
+  },
+  {
+    "id": 81200443,
+    "type": 276,
+    "ui": "general_turntable_UI",
+    "name": "activity_name_54200144",
+    "p1": "2026-11-26-0-0-0",
+    "p2": "2026-12-2-23-59-59",
+    "today": 7,
+    "cond": "1|57"
+  },
+  {
+    "id": 81200442,
+    "type": 58,
+    "ui": "ActivityEnergyDig01",
+    "name": "ActivityEnergyDig01",
+    "p1": "2026-11-26-0-0-0",
+    "p2": "2026-12-2-23-59-59",
+    "today": 7,
+    "cond": "1|4"
+  },
+  {
+    "id": 81200441,
+    "type": 145,
+    "ui": "ActivityBakingMaster",
+    "name": "BakingMaster01",
+    "p1": "2026-11-26-0-0-0",
+    "p2": "2026-12-2-23-59-59",
+    "today": 7,
+    "cond": "1|4"
+  },
+  {
+    "id": 1649,
+    "type": 2,
+    "ui": "ActivityShowV1",
+    "name": "world_boss_v2_title",
+    "p1": "2019-2-15-0-0-0",
+    "p2": "2031-2-21-23-59-59",
+    "today": 291,
+    "cond": "1|5"
+  },
+  {
+    "id": 260907007,
+    "type": 333,
+    "ui": "CHIP_BLESSING",
+    "name": "activity_name_79100871",
+    "p1": "2026-11-23-0-0-0",
+    "p2": "2026-12-2-23-59-59",
+    "today": 10,
+    "cond": "1|60"
+  },
+  {
+    "id": 38015416,
+    "type": 210,
+    "ui": "ACTIVITY_EB_FIELD_DOUBLE_BP",
+    "name": "activity_name_79100034",
+    "p1": "2026-11-30-0-0-0",
+    "p2": "2026-12-6-23-59-59",
+    "today": 3,
+    "cond": "1|80,25|8300"
+  },
+  {
+    "id": 58000008,
+    "type": 204,
+    "ui": "ActivityChipOverclocking",
+    "name": "rare_chip_key5",
+    "p1": "2023-12-13-0-0-0",
+    "p2": "2029-12-31-23-59-59",
+    "today": 1086,
+    "cond": "1|60"
+  },
+  {
+    "id": 38015417,
+    "type": 210,
+    "ui": "Activity_general_BP_merge2",
+    "name": "activity_name_54200064",
+    "p1": "2026-12-2-0-0-0",
+    "p2": "2026-12-8-23-59-59",
+    "today": 1,
+    "cond": "1|57"
+  },
+  {
+    "id": 38015418,
+    "type": 102,
+    "ui": "Activity_general_daily_merge2",
+    "name": "activity_name_54200065",
+    "p1": "2026-12-2-0-0-0",
+    "p2": "2026-12-8-23-59-59",
+    "today": 1,
+    "cond": "1|57"
+  },
+  {
+    "id": 58000010,
+    "type": 213,
+    "ui": "ActivityChipRefine",
+    "name": "chip_refine_01",
+    "p1": "2024-1-2-0-0-0",
+    "p2": "2029-12-31-23-59-59",
+    "today": 1066,
+    "cond": "26|3;2"
+  }
+]

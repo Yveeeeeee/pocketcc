@@ -19,6 +19,8 @@
  * @property {string} [label] 展示标签（category/group 自带；feature 为面板标签覆写）
  * @property {MenuNode[]} [children] 子节点（category -> 卡片，group -> 子项）
  * @property {boolean} [showFields] feature 为真时面板渲染 descriptor 的详细字段
+ * @property {boolean} [isNew] feature 为真时标题用醒目色 + 「新」角标渲染，用于标出后续补全的功能，
+ *   让用户一眼区分「原生功能」与「新补的」。功能稳定后可删掉该标记（纯展示，不影响任何逻辑）。
  * @property {boolean} [inlineStatus] 组内子项为真时，把 descriptor 第一个 type:'text' 字段的 get()
  *   内联到开关行（左标签 · 中状态值 · 右 checkbox），不展开详细字段块（当日次数统计只读行用）
  * @property {string} [storageKey] group 的配置存储键
@@ -61,6 +63,10 @@ export const MENU = [
         children: [
           // 当日次数统计（定稿口径）：各子项 descriptor 首行 type:'text' 只读进度经 inlineStatus 内联到开关行
           { id: 'dailySupply', kind: 'feature', label: '每日补给', inlineStatus: true },
+          { id: 'vipDaily', kind: 'feature', label: '军级奖励', inlineStatus: true, isNew: true },
+          { id: 'casinoFree', kind: 'feature', label: '免费抽奖', inlineStatus: true, isNew: true },
+          { id: 'shopCart', kind: 'feature', label: '购物车一键购买', inlineStatus: true, isNew: true },
+          { id: 'itemUse', kind: 'feature', label: '使用物品', showFields: true, isNew: true },
           { id: 'adDiamond', kind: 'feature', label: '广告领钻石', inlineStatus: true },
           { id: 'autoCoinCollect', kind: 'feature', label: '自动收取金币', inlineStatus: true },
           { id: 'armoryMaterial', kind: 'feature', label: '军火库生产材料', inlineStatus: true },
@@ -127,6 +133,7 @@ export const MENU = [
           { id: 'mechaTreasure', kind: 'feature', label: '重装母舰', inlineStatus: true },
           { id: 'domainTreasure', kind: 'feature', label: '领域寻宝', inlineStatus: true },
           { id: 'maskDance', kind: 'feature', label: '假面舞会', inlineStatus: true },
+          { id: 'activityCalendar', kind: 'feature', label: '活动日历', inlineStatus: true, isNew: true },
         ],
       },
       { id: 'titanBlessing', kind: 'feature', label: '泰坦祝福', showFields: true },

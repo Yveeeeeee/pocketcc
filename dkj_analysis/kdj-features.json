@@ -1,0 +1,410 @@
+{
+  "count": 81,
+  "items": [
+    {
+      "key": "attackMonster",
+      "label": "攻击黑暗敌军",
+      "checked": true
+    },
+    {
+      "key": "createAssembly",
+      "label": "自动发起集结",
+      "checked": false
+    },
+    {
+      "key": "helpRefugee",
+      "label": "自动拯救难民",
+      "checked": false
+    },
+    {
+      "key": "joinAssembly",
+      "label": "自动加入集结",
+      "checked": true
+    },
+    {
+      "key": "worldBoss",
+      "label": "击败战争之源",
+      "checked": true
+    },
+    {
+      "key": "quickRepair",
+      "label": "自动修理士兵",
+      "checked": false
+    },
+    {
+      "key": "avoidAttacked",
+      "label": "免受攻击保护",
+      "checked": true
+    },
+    {
+      "key": "fastAttack",
+      "label": "快速攻击",
+      "checked": false
+    },
+    {
+      "key": "sustainAttack",
+      "label": "连续攻击建筑",
+      "checked": false
+    },
+    {
+      "key": "avaBattlefield",
+      "label": "无双与小队",
+      "checked": true
+    },
+    {
+      "key": "airdropActivity",
+      "label": "空投补给获得",
+      "checked": false
+    },
+    {
+      "key": "deepseaTreasure",
+      "label": "深海寻宝",
+      "checked": false
+    },
+    {
+      "key": "dwarfMiner",
+      "label": "矿产大亨",
+      "checked": false
+    },
+    {
+      "key": "crossTreasure",
+      "label": "夺宝奇兵",
+      "checked": true
+    },
+    {
+      "key": "carnivalShopping",
+      "label": "狂欢购物",
+      "checked": false
+    },
+    {
+      "key": "personalDefender",
+      "label": "个人保卫战",
+      "checked": false
+    },
+    {
+      "key": "specialMineGather",
+      "label": "特殊矿采集",
+      "checked": false
+    },
+    {
+      "key": "bargainShop",
+      "label": "折扣商城",
+      "checked": false
+    },
+    {
+      "key": "commonTask",
+      "label": "超值活动",
+      "checked": true
+    },
+    {
+      "key": "pioneerBP",
+      "label": "先锋试炼",
+      "checked": false
+    },
+    {
+      "key": "easterGacha",
+      "label": "幸运扭蛋",
+      "checked": false
+    },
+    {
+      "key": "heroSpin",
+      "label": "装备转转乐",
+      "checked": true
+    },
+    {
+      "key": "casino",
+      "label": "幸运寻宝",
+      "checked": true
+    },
+    {
+      "key": "enigmaSecret",
+      "label": "异能秘境",
+      "checked": false
+    },
+    {
+      "key": "treasureShipDelivery",
+      "label": "夺宝飞船运送",
+      "checked": true
+    },
+    {
+      "key": "endlessPve",
+      "label": "卡特兹",
+      "checked": true
+    },
+    {
+      "key": "limitedExchange",
+      "label": "限时兑换",
+      "checked": true
+    },
+    {
+      "key": "recoveryShop",
+      "label": "道具回收",
+      "checked": false
+    },
+    {
+      "key": "gunfightBattle",
+      "label": "军火大作战",
+      "checked": true
+    },
+    {
+      "key": "heroGrandSlam",
+      "label": "英雄大满贯",
+      "checked": false
+    },
+    {
+      "key": "maskMystery",
+      "label": "假面迷城",
+      "checked": true
+    },
+    {
+      "key": "treasureMap",
+      "label": "合并藏宝图",
+      "checked": false
+    },
+    {
+      "key": "treasureShop",
+      "label": "宝藏商店道具",
+      "checked": false
+    },
+    {
+      "key": "treasureBoss",
+      "label": "宝藏守卫攻击",
+      "checked": false
+    },
+    {
+      "key": "dailySupply",
+      "label": "每日补给",
+      "checked": true
+    },
+    {
+      "key": "vip",
+      "label": "军级奖励",
+      "checked": true
+    },
+    {
+      "key": "weekCard",
+      "label": "周卡奖励",
+      "checked": false
+    },
+    {
+      "key": "monthlyCard",
+      "label": "月卡奖励",
+      "checked": true
+    },
+    {
+      "key": "goldBrickLoginGift",
+      "label": "金砖登录有礼",
+      "checked": true
+    },
+    {
+      "key": "limitScore",
+      "label": "特惠礼包",
+      "checked": true
+    },
+    {
+      "key": "financialCenter",
+      "label": "金融中心",
+      "checked": true
+    },
+    {
+      "key": "radar",
+      "label": "雷达任务",
+      "checked": true
+    },
+    {
+      "key": "wilderness",
+      "label": "荒野行动",
+      "checked": true
+    },
+    {
+      "key": "empireTreasure",
+      "label": "帝国宝藏",
+      "checked": false
+    },
+    {
+      "key": "arenaPve",
+      "label": "沙盘演习",
+      "checked": true
+    },
+    {
+      "key": "adventure",
+      "label": "远征行动",
+      "checked": true
+    },
+    {
+      "key": "crossPvp",
+      "label": "跨战区演习",
+      "checked": true
+    },
+    {
+      "key": "mineCave",
+      "label": "次元矿洞",
+      "checked": true
+    },
+    {
+      "key": "island",
+      "label": "岛屿作战",
+      "checked": true
+    },
+    {
+      "key": "dailyQuest",
+      "label": "悬赏任务",
+      "checked": true
+    },
+    {
+      "key": "birthdayCake",
+      "label": "生日蛋糕",
+      "checked": true
+    },
+    {
+      "key": "shareBox",
+      "label": "天降宝箱",
+      "checked": true
+    },
+    {
+      "key": "truck",
+      "label": "卡车争夺",
+      "checked": true
+    },
+    {
+      "key": "titanBless",
+      "label": "泰坦与芯片",
+      "checked": true
+    },
+    {
+      "key": "airdropExchange",
+      "label": "空投兑换",
+      "checked": true
+    },
+    {
+      "key": "giftCode",
+      "label": "礼品码",
+      "checked": true
+    },
+    {
+      "key": "gatherResource",
+      "label": "自动采集资源",
+      "checked": false
+    },
+    {
+      "key": "skillDecompose",
+      "label": "拆解英雄技能",
+      "checked": false
+    },
+    {
+      "key": "recruit",
+      "label": "英雄招募",
+      "checked": true
+    },
+    {
+      "key": "allianceBuild",
+      "label": "联盟采集",
+      "checked": false
+    },
+    {
+      "key": "collect",
+      "label": "收割金币",
+      "checked": true
+    },
+    {
+      "key": "material",
+      "label": "生产材料",
+      "checked": true
+    },
+    {
+      "key": "potionFactory",
+      "label": "制造中心",
+      "checked": false
+    },
+    {
+      "key": "talent",
+      "label": "军官院校",
+      "checked": false
+    },
+    {
+      "key": "enigmaBeastBreed",
+      "label": "培育基地",
+      "checked": true
+    },
+    {
+      "key": "beastAttrView",
+      "label": "宠物属性透视",
+      "checked": false
+    },
+    {
+      "key": "secretWeapon",
+      "label": "秘密武器",
+      "checked": true
+    },
+    {
+      "key": "citySkill",
+      "label": "花堡技能",
+      "checked": false
+    },
+    {
+      "key": "conquerorGather",
+      "label": "征服者采集",
+      "checked": false
+    },
+    {
+      "key": "useItem",
+      "label": "使用物品",
+      "checked": true
+    },
+    {
+      "key": "deleteLowArmy",
+      "label": "删除低级兵",
+      "checked": false
+    },
+    {
+      "key": "trainingArmy",
+      "label": "一键造兵",
+      "checked": false
+    },
+    {
+      "key": "mergeArmy",
+      "label": "自动合兵",
+      "checked": false
+    },
+    {
+      "key": "allianceMecha",
+      "label": "捐打联盟机甲",
+      "checked": true
+    },
+    {
+      "key": "relicItem",
+      "label": "领取遗迹道具",
+      "checked": true
+    },
+    {
+      "key": "donate",
+      "label": "联盟捐献",
+      "checked": true
+    },
+    {
+      "key": "allianceHelp",
+      "label": "联盟帮助",
+      "checked": true
+    },
+    {
+      "key": "allianceGift",
+      "label": "联盟礼物",
+      "checked": true
+    },
+    {
+      "key": "launchTower",
+      "label": "占领发射井",
+      "checked": false
+    },
+    {
+      "key": "allianceDefender",
+      "label": "联盟保卫战",
+      "checked": true
+    },
+    {
+      "key": "allianceBP",
+      "label": "联盟运输队",
+      "checked": true
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "count": 34,
+  "sample": [
+    {
+      "festivalIcon": "activity_icon_220424",
+      "extra2": null,
+      "atarget": [],
+      "timeType": 1,
+      "para1": "2026-11-26-0-0-0",
+      "para2": "2026-12-2-23-59-59",
+      "para3": null,
+      "extra1": null,
+      "type": 131,
+      "para4": null,
+      "para5": null,
+      "serverId": null,
+      "para6": null,
+      "id": 57047013,
+      "type_para10": null,
+      "priority_change": "",
+      "delete_activity_item": "",
+      "BP_Gift_show": null,
+      "showUiType": "ActivityRecoveryShop",
+      "rankReward": null,
+      "priority": 200,
+      "bannerDes": null,
+      "condition": "1|100",
+      "special_reward": null,
+      "isEndView": 0,
+      "name": "activity_name_220424",
+      "desc": "activity_des_220424",
+      "abTest": 0,
+      "rankType": "",
+      "rank_range": "",
+      "icon": "activity_icon_220424",
+      "BP_Gift_percent": 0,
+      "cTime": 1795622400,
+      "jumpTo": null,
+      "siegeMonster": 0,
+      "limitTime": 0,
+      "switch_control": null,
+      "recharge": "0",
+      "today": 7,
+      "extra": {
+        "records": [
+          {
+            "itemId": 300001,
+            "itemNum": 7705,
+            "time": 1795656009,
+            "id": 1
+          },
+          {
+            "itemId": 312001,
+            "itemNum": 22790,
+            "time": 1795656009,
+            "id": 2
+          },
+          {
+            "itemId": 320001,
+            "itemNum": 89303,
+            "time": 1795656009,
+            "id": 3
+          },
+          {
+            "itemId": 324001,
+            "itemNum": 474587,
+            "time": 1795656009,
+            "id": 4
+          },
+          {
+            "itemId": 301001,
+            "itemNum": 19024,
+            "time": 1795656009,
+            "id": 5
+          },
+          {
+            "itemId": 313001,
+            "itemNum": 21445,
+            "time": 1795656009,
+            "id": 6
+          },
+          {
+            "itemId": 321001,
+            "itemNum": 97507,
+            "time": 1795656009,
+            "id": 7
+          },
+          {
+            "itemId": 302001,
+            "itemNum": 25788,
+            "time": 1795656009,
+            "id": 8
+          },
+          {
+            "itemId": 310001,
+            "itemNum": 21090,
+            "time": 1795656009,
+            "id": 9
+          },
+          {
+            "itemId": 322001,
+            "itemNum": 1046,
+            "time": 1795656009,
+            "id": 10
+          },
+          {
+            "itemId": 323001,
+            "itemNum": 4003443,
+            "time": 1795656009,
+            "id": 11
+          },
+          {
+            "itemId": 303001,
+            "itemNum": 25193,
+            "time": 1795656009,
+            "id": 12
+          },
+          {
+            "itemId": 311001,
+            "itemNum": 21466,
+            "time": 1795656009,
+            "id": 13
+          }
+        ],
+        "exchanges": {
+          "21": {
+            "times": 1
+          },
+          "22": {
+            "times": 3
+          },
+          "23": {
+            "times": 10
+          },
+          "24": {
+            "times": 10
+          },
+          "25": {
+            "times": 10
+          },
+          "26": {
+            "times": 10
+          },
+          "27": {
+            "times": 4
+          },
+          "28": {
+            "times": 4
+          },
+          "29": {
+            "times": 4
+          },
+          "30": {
+            "times": 5
+          },
+          "31": {
+            "times": 5
+          },
+          "32": {
+            "times": 5
+          },
+          "33": {
+            "times": 3
+          },
+          "34": {
+            "times": 3
+          },
+          "35": {
+            "times": 30
+          },
+          "36": {
+            "times": 30
+          },
+          "37": {
+            "times": 300
+          },
+          "40": {
+            "times": 50
+          }
+        },
+        "max_record_id": 13
+      },
+      "tableInfoType": 3,
+      "dynamic_icon": null,
+      "activity_bubble": null,
+      "festivalEntrance": 1,
+      "type_para2": null,
+      "type_para1": null,
+      "type_para4": null,
+      "type_para3": null,
+      "radar_item": "",
+      "tableInfo": "recovery_shop_activity",
+      "endtime": 1796227199,
+      "banner": "activity_banner_5005180.jpg",
+      "begintime": 1795622400,
+      "bannerTittle": "activity_name_220424",
+      "extra_display_hour": 0,
+      "banner_vid": 0,
+      "type_para9": null,
+      "type_para6": null,
+      "type_para5": null,
+      "type_para8": null,
+      "onoff": 1,
+      "type_para7": null
+    },
+    {
+      "festivalIcon": "activityicon_83000181",
+      "extra2": null,
+      "atarget": [],
+      "timeType": 63,
+      "para1": "2026-11-26-0-0-0",
+      "para2": "2026-12-2-23-59-59",
+      "para3": null,
+      "extra1": null,
+      "type": 76,
+      "para4": null,
+      "para5": "23",
+      "serverId": null,
+      "para6": null,
+      "id": 83000183,
+      "type_para10": null,
+      "priority_change": "24|500",
+      "delete_activity_item": "",
+      "BP_Gift_show": null,
+      "showUiType": "Vertical_signin",
+      "rankReward": null,
+      "priority": 99999,
+      "bannerDes": null,
+      "condition": "1|10",
+      "special_reward": null,
+      "isEndView": 0,
+      "name": "activityname_83000181",
+      "desc": "Vertical_signin08",
+      "abTest": 0,
+      "rankType": "",
+      "rank_range": "",
+      "icon": "activityicon_83000181",
+      "BP_Gift_percent": 0,
+      "jumpTo": null,
+      "siegeMonster": 0,
+      "limitTime": 0,
+      "switch_control": null,
+      "recharge": "0",
+      "today": 7,
+      "extra": {
+        "map": {
+          "lastLoginTime": 1796140803,
+          "loginDay": 7,
+          "complementSign": 0,
+          "signDay": 7
+        }
+      },
+      "tableInfoType": 0,
+      "dynamic_icon": null,
+      "activity_bubble": null,
+      "festivalEntrance": 1,
+      "type_para2": null,
+      "type_para1": null,
+      "type_para4": null,
+      "type_para3": null,
+      "radar_item": "",
+      "tableInfo": null,
+      "endtime": 1796227199,
+      "banner": "activity_banner_83000176.jpg",
+      "begintime": 1795622400,
+      "bannerTittle": "activityname_83000181",
+      "extra_display_hour": 0,
+      "banner_vid": 0,
+      "type_para9": null,
+      "type_para6": null,
+      "type_para5": null,
+      "type_para8": null,
+      "onoff": 1,
+      "type_para7": null
+    }
+  ]
+}

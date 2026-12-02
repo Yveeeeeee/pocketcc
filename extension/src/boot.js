@@ -20,7 +20,6 @@ import { startPlayerWatch, waitUid } from './core/player.js';
 import { installAutoLogin } from './core/auto-login.js';
 import { installReconnectHooks, installLaunchWatchdog, watchLoginSuccess } from './core/session.js';
 import { mountUI } from './core/ui/index.js';
-import { showWelcome } from './core/ui/welcome.js';
 import { revision } from './core/update.js';
 import { installUpdateMirror, runSource } from './core/update-client.js';
 import { startSceneWatcher, getCurrentScene } from './core/scene-watcher.js';
@@ -116,8 +115,8 @@ import { installModeGate } from './core/mode.js';
       configsReady.then(() => {
         startFeatures();
         mountUI();
-        // 欢迎页只同步挂载，不进启动链：等它的那份 promise 由用户的手速决定，不该压在功能与面板之前
-        showWelcome();
+        // 署名欢迎浮层已停用：每次登录主城都会弹一次，打扰使用。
+        // welcome.js 的渲染函数保留（单测与 ui-snapshot 夹具仍在用 welcomeCardHTML），仅不再挂载。
       });
     });
     // 运行来源由壳交接（缓存远程体 / 包内基线 / 降级），真机排障时先看这一行再下结论

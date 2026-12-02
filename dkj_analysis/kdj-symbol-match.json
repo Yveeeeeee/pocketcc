@@ -1,0 +1,301 @@
+[
+  {
+    "sym": "ALLIANCE_Assembly_Repatriation",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "NO_QUEUE_HEART",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "LOGIN",
+    "cmds": [
+      1
+    ],
+    "dirs": [
+      "push",
+      "req:send"
+    ],
+    "count": 2,
+    "pccCovered": [
+      1
+    ],
+    "pccMissing": []
+  },
+  {
+    "sym": "USE_CASTLE_FACE",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "ChangeHeroSkillsIndex",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "CHANGE_ARMY_EQUIP_GROUP",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "ITEM_USE",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "GET_WORLD_INFO",
+    "cmds": [
+      901
+    ],
+    "dirs": [
+      "req:send",
+      "resp"
+    ],
+    "count": 17,
+    "pccCovered": [
+      901
+    ],
+    "pccMissing": []
+  },
+  {
+    "sym": "RECALL_MARCH",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "ALLIANCE_Assembly_Cancel",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "GET_MARCH_INFO",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "GoldBuyItem",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "March_Speed_Up_City_Skill_Use",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "MARCH_SPEED_UP",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "GET_TERRITORY_INFO",
+    "cmds": [
+      1001
+    ],
+    "dirs": [
+      "req:send",
+      "resp"
+    ],
+    "count": 9,
+    "pccCovered": [],
+    "pccMissing": [
+      1001
+    ]
+  },
+  {
+    "sym": "GET_ALL_MY_MARCH_INFO",
+    "cmds": [
+      856
+    ],
+    "dirs": [
+      "req:send",
+      "resp"
+    ],
+    "count": 8,
+    "pccCovered": [
+      856
+    ],
+    "pccMissing": []
+  },
+  {
+    "sym": "MOVE_CITY_POSITION",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "MARCH_WORLD_POINT",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "MARCH_WORLD_Build",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "ALLIANCE_Assembly_Create",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "ALLIANCE_Assembly_Join",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "WORLD_SEARCH_MONSTER",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "GET_MY_CASTLE_FACE",
+    "cmds": [
+      854
+    ],
+    "dirs": [
+      "req:send",
+      "resp"
+    ],
+    "count": 2,
+    "pccCovered": [],
+    "pccMissing": [
+      854
+    ]
+  },
+  {
+    "sym": "FORGET_HERO_SKILL",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "STUDY_HERO_SKILL",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "DELETE_BUILDING",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "DELETE_ARMY",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "ARMY_HELP",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "ARMY_HELP_ALL",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "ARMY_BATCH_MERGE",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "BATCH_BUILD_ORDER",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "ARMY_CANCEL_PRODUCE_ALL",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  },
+  {
+    "sym": "CREATE_TREASURE_MAP_DATA",
+    "cmds": [],
+    "dirs": [],
+    "count": 0,
+    "pccCovered": [],
+    "pccMissing": []
+  }
+]

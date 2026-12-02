@@ -25,3 +25,6 @@ nul
 references/
 # 编辑器本地配置（个人偏好，不外推给克隆者）
 .vscode/
+
+# JiuwenSwarm runtime file operation logs
+.agent_history/

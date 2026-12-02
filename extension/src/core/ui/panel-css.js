@@ -106,6 +106,14 @@ export const PANEL_CSS = `
     .pc-chev.invisible{visibility:hidden;}
     .pc-sec.open > .pc-sec-head .pc-chev{transform:rotate(90deg);}
     .pc-sec-title{flex:1;font-weight:600;font-size:13px;}
+    /* 新增功能标记：本次补全的 feat 用醒目色 + 角标，与原生功能一眼区分（menu.js 的 isNew 驱动） */
+    .pc-sec-title.pc-new{color:#2ea8ff;}
+    .pc-sec-title.pc-new::after{content:'新';display:inline-block;margin-left:6px;padding:0 4px;border-radius:3px;
+      background:#2ea8ff;color:#fff;font-size:10px;font-weight:700;line-height:14px;vertical-align:1px;}
+    /* 组内子项行（pc-row 的 label span）同款标记：色 + 角标，口径与卡片标题一致 */
+    .pc-row > span.pc-new{color:#2ea8ff;font-weight:600;}
+    .pc-row > span.pc-new::after{content:'新';display:inline-block;margin-left:5px;padding:0 3px;border-radius:3px;
+      background:#2ea8ff;color:#fff;font-size:9px;font-weight:700;line-height:13px;vertical-align:1px;}
     .pc-en,.pc-gen{width:16px;height:16px;cursor:pointer;flex:0 0 auto;}
     /* 窄视口（320px）下面板收窄，固定列数据表 min-content 会超出卡片：body 横向可滚使被裁控件仍可达（1.4.10 二维表豁免，但须可滚达） */
     .pc-sec-body{padding:4px 12px 10px;overflow-x:auto;overscroll-behavior-x:contain;}

@@ -1,0 +1,2062 @@
+{
+  "registryTotal": 271,
+  "observedDistinctCmd": 209,
+  "covered": 33,
+  "missing": 176,
+  "coverageRate": "15.8%",
+  "missingList": [
+    {
+      "cmd": 82,
+      "names": "LOGIN_OVER",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 128,
+      "names": "Get_BuildBoxesData",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 228,
+      "names": "GET_ARMY_EQUIP_GROUP",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 256,
+      "names": "ALLIANCE_COMMAND_V2_GET_LIST",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 269,
+      "names": "ALLIANCE_COMMAND_V2_GET_BUBBLE",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 312,
+      "names": "GET_QUEST_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 431,
+      "names": "GET_ISLAND_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 446,
+      "names": "GET_ISLE_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 508,
+      "names": "GetCrossFriend",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 671,
+      "names": "CHAT_CONNECT",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 693,
+      "names": "SyncPushSwitch",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 6
+    },
+    {
+      "cmd": 700,
+      "names": "GET_SERVER_EXCHANGE",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 733,
+      "names": "GET_BULLION_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 8
+    },
+    {
+      "cmd": 734,
+      "names": "BULLION_PRICE_REPORT",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 740,
+      "names": "LIMITED_TIME_OFFER_SCORE_OPNE",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 741,
+      "names": "LIMITED_TIME_OFFER_SCORE_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 756,
+      "names": "ACTIVITY_REVERSECARD_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 6
+    },
+    {
+      "cmd": 793,
+      "names": "INTEGRAL_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 836,
+      "names": "GET_ShakeMoneyTreeData",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 847,
+      "names": "GET_USER_SERVERLIST",
+      "dirs": [
+        "req:send"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 854,
+      "names": "GET_MY_CASTLE_FACE",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 858,
+      "names": "GET_MY_ARMYLINE_FACE",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 861,
+      "names": "HERO_GET_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 867,
+      "names": "CASINO_QUERY",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 4
+    },
+    {
+      "cmd": 883,
+      "names": "GET_MY_HEADFRAMES",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 8
+    },
+    {
+      "cmd": 909,
+      "names": "GET_PLAYER_POINT",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3
+    },
+    {
+      "cmd": 930,
+      "names": "GET_GAME_NOTICE",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 933,
+      "names": "MAIL_nGetGroupList",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 10
+    },
+    {
+      "cmd": 938,
+      "names": "MAIL_nUnreadCount_Now",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 944,
+      "names": "ChatGroupGetList",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 953,
+      "names": "ALLIANCE_PVP",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 954,
+      "names": "GET_CHAT_PUSH_LIST",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1000,
+      "names": "LEAVE_WORLDMAP",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3
+    },
+    {
+      "cmd": 1001,
+      "names": "GET_TERRITORY_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 9
+    },
+    {
+      "cmd": 1004,
+      "names": "GET_WORLD_SITE_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 5
+    },
+    {
+      "cmd": 1024,
+      "names": "GET_AIRDROP_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 5
+    },
+    {
+      "cmd": 1036,
+      "names": "GET_THRONE_BATTLE_VOTE_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1050,
+      "names": "GET_VOTE_TIME_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1070,
+      "names": "WORLDSITE_RECOMMOND",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1083,
+      "names": "GET_MIX_TERRITORY_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 9
+    },
+    {
+      "cmd": 1123,
+      "names": "ALLIANCE_GET_MEMBER_RANK_LIST",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1138,
+      "names": "ALLIANCE_GET_HELPLIST",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1143,
+      "names": "ALLIANCE_GET_SCIENCE",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1148,
+      "names": "ALLIANCE_SCIENCE_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 4
+    },
+    {
+      "cmd": 1149,
+      "names": "ALLIANCE_SHOP",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1154,
+      "names": "ALLIANCE_GET_TERRITORY",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 5
+    },
+    {
+      "cmd": 1170,
+      "names": "GetAllianceExchangesByTypeHandlerNew",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1171,
+      "names": "Get_Alliance_Chat_Reward_List",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1196,
+      "names": "Get_Alliance_Free_Zone_Data",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1197,
+      "names": "GET_ALLIANCE_SKILL",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1200,
+      "names": "ALLIANCE_Assemblys",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1207,
+      "names": "ALLIANCE_Assistances",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1209,
+      "names": "ALLIANCE_AssistanceRecored",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1210,
+      "names": "ALLIANCE_AssemblyBattleRecored",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1318,
+      "names": "GET_LEARN_TALENT_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1339,
+      "names": "FIND_MOD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1347,
+      "names": "ActivityCalendarGetData",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 5
+    },
+    {
+      "cmd": 1379,
+      "names": "Get_Treasure_Theme_Data",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1398,
+      "names": "ProductionListGet",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1484,
+      "names": "EC_STRONGEST_LEADER_COMPETITION",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1517,
+      "names": "GET_AIHELP_UNREAD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1658,
+      "names": "GET_WORLD_SERVER_BRIEFING",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1661,
+      "names": "ARENA_PVE_MAIN_REQUEST",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1673,
+      "names": "King_Mark_Get",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1702,
+      "names": "GET_DECORATION_SUITS",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1736,
+      "names": "CROSS_ARENA_GET_BATTLE_LOG",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1740,
+      "names": "GET_HERO_BOND_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1742,
+      "names": "GET_TRANSPORT_EFFECT_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1748,
+      "names": "WORLDEMOJI_GET",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1768,
+      "names": "ELEMENT_SCIENCE_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 1801,
+      "names": "MONEY_TREE_INFO_V1",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 2015,
+      "names": "POWER_GET_DETAIL",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 2030,
+      "names": "GET_HERO_SWITCH_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 2035,
+      "names": "REQUEST_HERO_VIDEO_REWARD_LIST",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 3518,
+      "names": "RADAR_STORY",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 3570,
+      "names": "APPEARANCE_OPEN",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 4
+    },
+    {
+      "cmd": 4001,
+      "names": "GET_OPC_STATE",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 15
+    },
+    {
+      "cmd": 4128,
+      "names": "Get_Building_Skill_Data",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 4135,
+      "names": "GET_EMPIRE_TREASURE_RANK_INFOS",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 4162,
+      "names": "GET_SECRET_WEAPON_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 4165,
+      "names": "GET_SECRET_WEAPON_TASK_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 4179,
+      "names": "GET_THOR_WORLD_SCIENCE",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 4187,
+      "names": "GET_GLORIOUS_WORLD_TRAINING",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 4204,
+      "names": "SHOPPING_CAR_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 4394,
+      "names": "CONQUEROR2025_WASTELAND_SNOW_FIGHT_POINT_FLOOR",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 3
+    },
+    {
+      "cmd": 4787,
+      "names": "GET_USER_EMOTION",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 5014,
+      "names": "GET_ALLIANCE_GIFT_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 5501,
+      "names": "MECHA_GET_ALL",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 5643,
+      "names": "MECHA_BATTLE_GET_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 6001,
+      "names": "GET_BEHEMOTH_WORLD_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 9
+    },
+    {
+      "cmd": 6010,
+      "names": "BEHEMOTH_GET_STAGE_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 6452,
+      "names": "ALL_HERO_EQUIPS",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 6459,
+      "names": "HERO_EQUIP_SCHEMES",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 6465,
+      "names": "HERO_EQUIP_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 6470,
+      "names": "ESCORT_TRUCK_OPEN",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 6500,
+      "names": "FUNCTION_REMIND_GET_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 6514,
+      "names": "AUTO_HUNT_GET_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 6759,
+      "names": "Home_Get_Player_Attack_Log",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 7101,
+      "names": "ALLIANCE_BEHEMOTH_LIST",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 7301,
+      "names": "WORLD_MODIFY_GET_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 7341,
+      "names": "GET_RELIC_PILLAR_PVE_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 7501,
+      "names": "CROSS_TREASURE_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 7503,
+      "names": "CROSS_TREASURE_SERVER_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 6
+    },
+    {
+      "cmd": 7579,
+      "names": "CROSS_TREASURE_GRAIL_INFOS",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 7588,
+      "names": "CS_HUNT_GRIAL_MSG",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3
+    },
+    {
+      "cmd": 7611,
+      "names": "CROSS_ALLIANCE_ROYAL_OPEN",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 9032,
+      "names": "LKM_GET_RED",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 5
+    },
+    {
+      "cmd": 9625,
+      "names": "HAPPY_GO_GET_LIKE_PANEL",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 3
+    },
+    {
+      "cmd": 9630,
+      "names": "HAPPY_GO_GET_WORLD_LIST",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 5
+    },
+    {
+      "cmd": 9879,
+      "names": "GOLD_BRICK_GET_RATE_CFG",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 9882,
+      "names": "GET_ALL_COLLECTION_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 9961,
+      "names": "NOTICE_BOARD_GET_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 9972,
+      "names": "GET_WONDER_LOCAL_WAR_TAB_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 10001,
+      "names": "PUSH_RESOURCE",
+      "dirs": [
+        "push"
+      ],
+      "count": 3
+    },
+    {
+      "cmd": 10012,
+      "names": "PUSH_STAR",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10028,
+      "names": "PUSH_ALLIANCE_ASSIST_DATA",
+      "dirs": [
+        "push"
+      ],
+      "count": 9
+    },
+    {
+      "cmd": 10054,
+      "names": "PUSH_NOTICE_PARA",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10055,
+      "names": "PUSH_BUFF",
+      "dirs": [
+        "push"
+      ],
+      "count": 20
+    },
+    {
+      "cmd": 10056,
+      "names": "PUSH_ALLIANCE_BUFF",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10081,
+      "names": "LIKE_CHANGE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10101,
+      "names": "PUSH_BUILDING",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10169,
+      "names": "WORLD_SITE_PUSH",
+      "dirs": [
+        "push"
+      ],
+      "count": 14
+    },
+    {
+      "cmd": 10173,
+      "names": "PUSH_THRONE_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10174,
+      "names": "PUSH_THRONE_KING_GIFT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10185,
+      "names": "PUSH_CHANGE_APP_ICON",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10267,
+      "names": "WORLD_BOSS_APPEAR",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10268,
+      "names": "WORLD_BOSS_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10427,
+      "names": "PUSH_ALLIANCE_HELP_ADD",
+      "dirs": [
+        "push"
+      ],
+      "count": 3
+    },
+    {
+      "cmd": 10430,
+      "names": "PUSH_ALLIANCE_SCIENCEDATA",
+      "dirs": [
+        "push"
+      ],
+      "count": 13
+    },
+    {
+      "cmd": 10447,
+      "names": "ALLIANCE_BADGE_AND_TASK_RED_DOT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10504,
+      "names": "PUSH_FIRST_CHARGE_BENEFIT_CHANGE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10541,
+      "names": "ALLIANCE_TD_STATE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10548,
+      "names": "ALLIANCE_TD_BEHEMOTH_MARCH_TIMES",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10582,
+      "names": "ALLIANCE_TD_B2_NUM",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10583,
+      "names": "ALLIANCE_TD_B2_FOCUS_FIRE_CHANGE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10709,
+      "names": "PUSH_MAX_ITEM",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10902,
+      "names": "PUSH_TREASURE_TIME",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10914,
+      "names": "PUSH_ALLIANCEBP_ACTIVITYPOINT",
+      "dirs": [
+        "push"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 10921,
+      "names": "PUSH_HERO_PICK_CONFIG",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10923,
+      "names": "V5_HERO_REISSUE_FUNC_INFO_INIT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 10926,
+      "names": "HERO_PENDING_TALENTS_CHANGE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 11016,
+      "names": "Push_PresetMarchData",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 11025,
+      "names": "Push_Ship_Unlock",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 11031,
+      "names": "PUSH_WORLDEMOJI_INIT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 11063,
+      "names": "WORLD_MAP_COMMAND_FUNC_INFO_INIT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 11065,
+      "names": "WORLD_MAP_COMMAND_INIT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 11077,
+      "names": "BIRTHDAY_INIT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 13000,
+      "names": "PUSH_SERVER_STATE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 13200,
+      "names": "EIGHT_COUNTRY_STATUS",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 13302,
+      "names": "CAB_ALLIANCE_BASE_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 19999,
+      "names": "RED_POINT_CHANGE",
+      "dirs": [
+        "push"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 20007,
+      "names": "SERVER_SCHEDULE_PUSH_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 20008,
+      "names": "SERVER_SCHEDULE_TASK_INIT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21050,
+      "names": "CONQUEROR_ENERGY_FRAGMENTATION_STATUS",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21051,
+      "names": "CONQUEROR_ENERGY_FRAGMENTATION_DESC",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21200,
+      "names": "NEW_CAB_ALLIANCE_BASE_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21209,
+      "names": "TEAM_MATCH_BASE_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21300,
+      "names": "PUSH_COLOSSEUM_BATTLE_DATA",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21327,
+      "names": "PUSH_PLAYER_MECHA_SKIN_DATA",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21341,
+      "names": "RELIC_PILLAR_GVE_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21344,
+      "names": "RELIC_PILLAR_GVE_RED_POINT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21390,
+      "names": "CROSS_TREASURE_COLLECTION_FUNC_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21391,
+      "names": "CROSS_TREASURE_RED_POINT",
+      "dirs": [
+        "push"
+      ],
+      "count": 2
+    },
+    {
+      "cmd": 21454,
+      "names": "SNATCH_TREASURE_SHIP_RED_POINT",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21508,
+      "names": "WEEK_CARD",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21538,
+      "names": "ENIGMA_SECRET_ACTIVITY_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21550,
+      "names": "ESCORT_TRUCK_OPEN_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21610,
+      "names": "ENIGMA_CONQUEROR_ENERGY_FRAGMENTATION_STATUS",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21611,
+      "names": "ENIGMA_CONQUEROR_ENERGY_FRAGMENTATION_DESC",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21625,
+      "names": "CNC_MM_TRAIN_STATUS",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21745,
+      "names": "MONTH_CARD_V2_STATUS_CHANGE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21773,
+      "names": "INFORMATION_SKIN_INFO_PUSH",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21774,
+      "names": "HALO_SKIN_INFO_PUSH",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21780,
+      "names": "SEND_MONTH_CARD",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 21932,
+      "names": "WONDER_LOCAL_WAR_STATE_CHANGED",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    },
+    {
+      "cmd": 22050,
+      "names": "SERIES_FROST_WARZONE_ICE_BEAST_WORLD_CHANGE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1
+    }
+  ],
+  "coveredList": [
+    {
+      "cmd": 1,
+      "names": "LOGIN",
+      "dirs": [
+        "push",
+        "req:send"
+      ],
+      "count": 2,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "daily-deal",
+        "daily-supply"
+      ],
+      "note": "push LOGIN：UserData 全量重同步（含 timeReward/choose_hero_daily_reward 日切重置态，0 点后可迟到几十分钟）"
+    },
+    {
+      "cmd": 102,
+      "names": "GET_ORDER",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "auto-coin-collect"
+      ],
+      "note": "收取主城建筑产出（V1 send，{id:建筑实例id}）"
+    },
+    {
+      "cmd": 841,
+      "names": "GET_ACTIVITY_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 13,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "alliance-defender",
+        "titan-blessing"
+      ],
+      "note": "活动数据总查询（GET_ACTIVITY_DATA，req {}；resp {alist:[{type,id,alMonsterSiege,atarget,…}]}，type26=联盟保卫战，.id=活动 aid）"
+    },
+    {
+      "cmd": 856,
+      "names": "GET_ALL_MY_MARCH_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 8,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "march"
+      ],
+      "note": "全量本人行军（视口无关 Home 亦有）——行军列表权威源"
+    },
+    {
+      "cmd": 901,
+      "names": "GET_WORLD_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 17,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "feast",
+        "map",
+        "wl-chest",
+        "wl-mine"
+      ],
+      "note": "视口地块拉取（客户端自报 x/y/width/height）；315/310 地块 m.specIndex/leftTimes 唯一通道"
+    },
+    {
+      "cmd": 1031,
+      "names": "GET_TOWER_LIST",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "auto-farm"
+      ],
+      "note": "本人机械设施权威列表（{list:[塔对象]}，pid=自己 UID 字符串）"
+    },
+    {
+      "cmd": 1055,
+      "names": "GET_GUN_FIGHT_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 14,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "launch-silo"
+      ],
+      "note": "占领发射井活动信息 + 4 井归属（JSON send，{}）"
+    },
+    {
+      "cmd": 1057,
+      "names": "GET_GUN_FIGHT_USER_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 5,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "launch-silo"
+      ],
+      "note": "发射井个人积分与已领档位（JSON send，{}）"
+    },
+    {
+      "cmd": 1058,
+      "names": "GET_GUN_FIGHT_USER_REWARD",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "launch-silo"
+      ],
+      "note": "领取发射井某档位积分奖励（JSON send，{score:num}）"
+    },
+    {
+      "cmd": 1160,
+      "names": "ALLIANCE_BOSS_GET_INFO",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 4,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "alliance-boss"
+      ],
+      "note": "主动查联盟机甲全量信息（ALLIANCE_BOSS_GET_INFO）"
+    },
+    {
+      "cmd": 1193,
+      "names": "ALLIANCE_RECORD_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "auto-farm"
+      ],
+      "note": "全量拉联盟记录（含机械田建造事件，视口无关）"
+    },
+    {
+      "cmd": 1353,
+      "names": "GET_ALLIANCE_DISPLAY_TIME",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 11,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "alliance-defender"
+      ],
+      "note": "联盟保卫战展示时刻（GET_ALLIANCE_DISPLAY_TIME，req {}；resp {st,et,det,siegeStatus,actSpec,redDot}，et 为展示结束非战斗结束，redDot[42] 个人可领档数、redDot[43] 排行奖可领标记）"
+    },
+    {
+      "cmd": 1387,
+      "names": "getStrengthenMakingData",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "potion-craft"
+      ],
+      "note": "制药队列唯一权威读（getStrengthenMakingData，恒含 {making,unlock}）"
+    },
+    {
+      "cmd": 1426,
+      "names": "GET_CROSS_HOSPITAL_QUEUES",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "quick-repair"
+      ],
+      "note": "跨服战场医院队列权威读"
+    },
+    {
+      "cmd": 1570,
+      "names": "ENIGMA_BEAST_GET_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "beast-breed"
+      ],
+      "note": "异能兽池全量（ENIGMA_BEAST_GET_INFO，req {} → infos[]）"
+    },
+    {
+      "cmd": 1752,
+      "names": "GET_CITY_SKILL_DATA",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 2,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "city-skill"
+      ],
+      "note": "拉城市皮肤技能冷却数据（{} → d.skinSkills[]）"
+    },
+    {
+      "cmd": 3504,
+      "names": "RadarGetInfo",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "radar-task"
+      ],
+      "note": "雷达主数据全量（RadarGetInfo，{clearFinishNotify:1} 真机实证）"
+    },
+    {
+      "cmd": 4169,
+      "names": "CD_SKILL_INFO",
+      "dirs": [
+        "req:sendPB",
+        "resp"
+      ],
+      "count": 2,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "secret-weapon-drop"
+      ],
+      "note": "查秘密武器特技次数/冷却（CD_SKILL_INFO，PB V1；发 4170 前的权威闸门）"
+    },
+    {
+      "cmd": 6486,
+      "names": "ESCORT_TRUCK_GET_REFRESH_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "truck-intercept"
+      ],
+      "note": "拉卡车拦截每日次数与刷新时间点（ESCORT_TRUCK_GET_REFRESH_INFO）"
+    },
+    {
+      "cmd": 7415,
+      "names": "WORLD_MINE_CAVE_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 4,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "mine-cave"
+      ],
+      "note": "世界矿（WORLD_MINE_CAVE_INFO，{refresh}：0 进入拉取/1 刷新）"
+    },
+    {
+      "cmd": 7428,
+      "names": "SELF_MINE_CAVE_INFO2",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 9,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "mine-cave"
+      ],
+      "note": "自矿聚合（SELF_MINE_CAVE_INFO2，{openPanel} → selfMineInfo）"
+    },
+    {
+      "cmd": 9706,
+      "names": "GET_AD_MONTH_CARD_WATCH_INFO",
+      "dirs": [
+        "req:sendPBV2",
+        "resp"
+      ],
+      "count": 2,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "ad-diamond"
+      ],
+      "note": "查广告月卡各槽位当日已领态（sendPBV2）"
+    },
+    {
+      "cmd": 9956,
+      "names": "GET_BOSS_INFO_V2",
+      "dirs": [
+        "req:send",
+        "resp"
+      ],
+      "count": 3,
+      "regDirs": [
+        "C2S"
+      ],
+      "feats": [
+        "source-of-war"
+      ],
+      "note": "查询当前战争之源 BOSS（旧 JSON send → {bossId,id,x,y,reason}）"
+    },
+    {
+      "cmd": 10007,
+      "names": "MARCH_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 324,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "alliance-defender",
+        "secret-realm",
+        "wl-mine"
+      ],
+      "note": "push 行军信息（state 1 行军/2 到达/12 交战；marchId 字符串，target.targetType=目标 pointType）"
+    },
+    {
+      "cmd": 10018,
+      "names": "PUSH_TILEINFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 122,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "feast",
+        "mask-dance",
+        "secret-realm",
+        "wl-chest"
+      ],
+      "note": "push 瓦片增量（315 宝箱行 + 310 巨熊宝藏行；玩家城 p.cityReward 挂 pointType=1；m.state 口径 PabFightStageState）"
+    },
+    {
+      "cmd": 10029,
+      "names": "GUN_FIGHT_REWARD_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 1,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "launch-silo"
+      ],
+      "note": "push 发射井个人积分/已领档位刷新"
+    },
+    {
+      "cmd": 10053,
+      "names": "PUSH_USER_DATA_COMMON",
+      "dirs": [
+        "push"
+      ],
+      "count": 3,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "daily-deal",
+        "mask-dance"
+      ],
+      "note": "push 增量下发 danceRec/myReceiveDance、choose_hero_daily_reward 等（今日领取权威态）"
+    },
+    {
+      "cmd": 10132,
+      "names": "ENIGMA_BEAST_BREEDING_CHANGE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "beast-breed"
+      ],
+      "note": "push 整包 breedData（唤醒 + 培育每日配额唯一来源）"
+    },
+    {
+      "cmd": 10401,
+      "names": "PUSH_TOOL",
+      "dirs": [
+        "push"
+      ],
+      "count": 2,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "auto-farm"
+      ],
+      "note": ""
+    },
+    {
+      "cmd": 10442,
+      "names": "PUSH_ALLIANCE_GIFT_INFO",
+      "dirs": [
+        "push"
+      ],
+      "count": 3,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "alliance-gift"
+      ],
+      "note": "push 联盟礼物信息更新（仅作唤醒源，不读载荷）"
+    },
+    {
+      "cmd": 10453,
+      "names": "ALLIANCE_HELP_REGET",
+      "dirs": [
+        "push"
+      ],
+      "count": 9,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "alliance-help"
+      ],
+      "note": "push 联盟帮助数据整表重取（UpdateAllianceHelpData 重建列表/计数）"
+    },
+    {
+      "cmd": 10912,
+      "names": "PUSH_ONE_ACTIVITYEXTRA",
+      "dirs": [
+        "push"
+      ],
+      "count": 1,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "domain-treasure",
+        "mecha-treasure",
+        "sea-treasure"
+      ],
+      "note": "push 活动 extra 更新（{aid,extra}；新矿脉诞生时推它）"
+    },
+    {
+      "cmd": 21375,
+      "names": "USER_CROSS_TREASURE_CHANGE",
+      "dirs": [
+        "push"
+      ],
+      "count": 1,
+      "regDirs": [
+        "S2C"
+      ],
+      "feats": [
+        "cs-hunt"
+      ],
+      "note": "push 本人夺宝次数变更（huntCount 唯一来源，{count:Long,lastRecoverTimeMill:Long,mark}）"
+    }
+  ]
+}

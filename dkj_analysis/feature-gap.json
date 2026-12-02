@@ -1,0 +1,473 @@
+{
+  "kdjTotal": 81,
+  "mapped": 36,
+  "gaps": 45,
+  "pccFeatDirs": 57,
+  "pccOnlyCount": 25,
+  "gapList": [
+    {
+      "key": "helpRefugee",
+      "label": "自动拯救难民"
+    },
+    {
+      "key": "avaBattlefield",
+      "label": "无双与小队"
+    },
+    {
+      "key": "airdropActivity",
+      "label": "空投补给获得"
+    },
+    {
+      "key": "dwarfMiner",
+      "label": "矿产大亨"
+    },
+    {
+      "key": "carnivalShopping",
+      "label": "狂欢购物"
+    },
+    {
+      "key": "commonTask",
+      "label": "超值活动"
+    },
+    {
+      "key": "pioneerBP",
+      "label": "先锋试炼"
+    },
+    {
+      "key": "easterGacha",
+      "label": "幸运扭蛋"
+    },
+    {
+      "key": "heroSpin",
+      "label": "装备转转乐"
+    },
+    {
+      "key": "casino",
+      "label": "幸运寻宝"
+    },
+    {
+      "key": "treasureShipDelivery",
+      "label": "夺宝飞船运送"
+    },
+    {
+      "key": "endlessPve",
+      "label": "卡特兹"
+    },
+    {
+      "key": "limitedExchange",
+      "label": "限时兑换"
+    },
+    {
+      "key": "recoveryShop",
+      "label": "道具回收"
+    },
+    {
+      "key": "heroGrandSlam",
+      "label": "英雄大满贯"
+    },
+    {
+      "key": "treasureMap",
+      "label": "合并藏宝图"
+    },
+    {
+      "key": "treasureShop",
+      "label": "宝藏商店道具"
+    },
+    {
+      "key": "treasureBoss",
+      "label": "宝藏守卫攻击"
+    },
+    {
+      "key": "vip",
+      "label": "军级奖励"
+    },
+    {
+      "key": "weekCard",
+      "label": "周卡奖励"
+    },
+    {
+      "key": "monthlyCard",
+      "label": "月卡奖励"
+    },
+    {
+      "key": "goldBrickLoginGift",
+      "label": "金砖登录有礼"
+    },
+    {
+      "key": "limitScore",
+      "label": "特惠礼包"
+    },
+    {
+      "key": "financialCenter",
+      "label": "金融中心"
+    },
+    {
+      "key": "wilderness",
+      "label": "荒野行动"
+    },
+    {
+      "key": "empireTreasure",
+      "label": "帝国宝藏"
+    },
+    {
+      "key": "arenaPve",
+      "label": "沙盘演习"
+    },
+    {
+      "key": "adventure",
+      "label": "远征行动"
+    },
+    {
+      "key": "crossPvp",
+      "label": "跨战区演习"
+    },
+    {
+      "key": "island",
+      "label": "岛屿作战"
+    },
+    {
+      "key": "dailyQuest",
+      "label": "悬赏任务"
+    },
+    {
+      "key": "shareBox",
+      "label": "天降宝箱"
+    },
+    {
+      "key": "airdropExchange",
+      "label": "空投兑换"
+    },
+    {
+      "key": "giftCode",
+      "label": "礼品码"
+    },
+    {
+      "key": "skillDecompose",
+      "label": "拆解英雄技能"
+    },
+    {
+      "key": "recruit",
+      "label": "英雄招募"
+    },
+    {
+      "key": "allianceBuild",
+      "label": "联盟采集"
+    },
+    {
+      "key": "talent",
+      "label": "军官院校"
+    },
+    {
+      "key": "beastAttrView",
+      "label": "宠物属性透视"
+    },
+    {
+      "key": "conquerorGather",
+      "label": "征服者采集"
+    },
+    {
+      "key": "useItem",
+      "label": "使用物品"
+    },
+    {
+      "key": "deleteLowArmy",
+      "label": "删除低级兵"
+    },
+    {
+      "key": "trainingArmy",
+      "label": "一键造兵"
+    },
+    {
+      "key": "mergeArmy",
+      "label": "自动合兵"
+    },
+    {
+      "key": "donate",
+      "label": "联盟捐献"
+    }
+  ],
+  "coveredList": [
+    {
+      "key": "attackMonster",
+      "label": "攻击黑暗敌军",
+      "pccFeat": "auto-hunt"
+    },
+    {
+      "key": "createAssembly",
+      "label": "自动发起集结",
+      "pccFeat": "alliance-rally"
+    },
+    {
+      "key": "joinAssembly",
+      "label": "自动加入集结",
+      "pccFeat": "alliance-rally"
+    },
+    {
+      "key": "worldBoss",
+      "label": "击败战争之源",
+      "pccFeat": "source-of-war"
+    },
+    {
+      "key": "quickRepair",
+      "label": "自动修理士兵",
+      "pccFeat": "quick-repair"
+    },
+    {
+      "key": "avoidAttacked",
+      "label": "免受攻击保护",
+      "pccFeat": "auto-defense"
+    },
+    {
+      "key": "fastAttack",
+      "label": "快速攻击",
+      "pccFeat": "quick-attack"
+    },
+    {
+      "key": "sustainAttack",
+      "label": "连续攻击建筑",
+      "pccFeat": "quick-attack"
+    },
+    {
+      "key": "deepseaTreasure",
+      "label": "深海寻宝",
+      "pccFeat": "sea-treasure"
+    },
+    {
+      "key": "crossTreasure",
+      "label": "夺宝奇兵",
+      "pccFeat": "domain-treasure"
+    },
+    {
+      "key": "personalDefender",
+      "label": "个人保卫战",
+      "pccFeat": "alliance-defender"
+    },
+    {
+      "key": "specialMineGather",
+      "label": "特殊矿采集",
+      "pccFeat": "wl-mine"
+    },
+    {
+      "key": "bargainShop",
+      "label": "折扣商城",
+      "pccFeat": "daily-deal"
+    },
+    {
+      "key": "enigmaSecret",
+      "label": "异能秘境",
+      "pccFeat": "secret-realm"
+    },
+    {
+      "key": "gunfightBattle",
+      "label": "军火大作战",
+      "pccFeat": "launch-silo"
+    },
+    {
+      "key": "maskMystery",
+      "label": "假面迷城",
+      "pccFeat": "mask-dance"
+    },
+    {
+      "key": "dailySupply",
+      "label": "每日补给",
+      "pccFeat": "daily-supply"
+    },
+    {
+      "key": "radar",
+      "label": "雷达任务",
+      "pccFeat": "radar-task"
+    },
+    {
+      "key": "mineCave",
+      "label": "次元矿洞",
+      "pccFeat": "mine-cave"
+    },
+    {
+      "key": "birthdayCake",
+      "label": "生日蛋糕",
+      "pccFeat": "birthday-bless"
+    },
+    {
+      "key": "truck",
+      "label": "卡车争夺",
+      "pccFeat": "truck-intercept"
+    },
+    {
+      "key": "titanBless",
+      "label": "泰坦与芯片",
+      "pccFeat": "titan-blessing"
+    },
+    {
+      "key": "gatherResource",
+      "label": "自动采集资源",
+      "pccFeat": "auto-farm"
+    },
+    {
+      "key": "collect",
+      "label": "收割金币",
+      "pccFeat": "auto-coin-collect"
+    },
+    {
+      "key": "material",
+      "label": "生产材料",
+      "pccFeat": "armory-material"
+    },
+    {
+      "key": "potionFactory",
+      "label": "制造中心",
+      "pccFeat": "potion-craft"
+    },
+    {
+      "key": "enigmaBeastBreed",
+      "label": "培育基地",
+      "pccFeat": "beast-breed"
+    },
+    {
+      "key": "secretWeapon",
+      "label": "秘密武器",
+      "pccFeat": "secret-weapon-drop"
+    },
+    {
+      "key": "citySkill",
+      "label": "花堡技能",
+      "pccFeat": "city-skill"
+    },
+    {
+      "key": "allianceMecha",
+      "label": "捐打联盟机甲",
+      "pccFeat": "alliance-behemoth"
+    },
+    {
+      "key": "relicItem",
+      "label": "领取遗迹道具",
+      "pccFeat": "relic-reward"
+    },
+    {
+      "key": "allianceHelp",
+      "label": "联盟帮助",
+      "pccFeat": "alliance-help"
+    },
+    {
+      "key": "allianceGift",
+      "label": "联盟礼物",
+      "pccFeat": "alliance-gift"
+    },
+    {
+      "key": "launchTower",
+      "label": "占领发射井",
+      "pccFeat": "launch-silo"
+    },
+    {
+      "key": "allianceDefender",
+      "label": "联盟保卫战",
+      "pccFeat": "alliance-defender"
+    },
+    {
+      "key": "allianceBP",
+      "label": "联盟运输队",
+      "pccFeat": "energy-convoy"
+    }
+  ],
+  "pccOnly": [
+    {
+      "cat": "activity",
+      "feat": "cs-hunt"
+    },
+    {
+      "cat": "activity",
+      "feat": "floatcar"
+    },
+    {
+      "cat": "activity",
+      "feat": "mecha-treasure"
+    },
+    {
+      "cat": "alliance",
+      "feat": "alliance-boss"
+    },
+    {
+      "cat": "alliance",
+      "feat": "alliance-science"
+    },
+    {
+      "cat": "battle",
+      "feat": "imperial-decree"
+    },
+    {
+      "cat": "cq26",
+      "feat": "ark-energy"
+    },
+    {
+      "cat": "cq26",
+      "feat": "excav"
+    },
+    {
+      "cat": "cq26",
+      "feat": "feast"
+    },
+    {
+      "cat": "cq26",
+      "feat": "ice-shake"
+    },
+    {
+      "cat": "cq26",
+      "feat": "mammoth"
+    },
+    {
+      "cat": "cq26",
+      "feat": "shop"
+    },
+    {
+      "cat": "cq26",
+      "feat": "train"
+    },
+    {
+      "cat": "cq26",
+      "feat": "wl-beast"
+    },
+    {
+      "cat": "cq26",
+      "feat": "wl-chest"
+    },
+    {
+      "cat": "player",
+      "feat": "ad-diamond"
+    },
+    {
+      "cat": "player",
+      "feat": "casino-free"
+    },
+    {
+      "cat": "player",
+      "feat": "fear-star-rally"
+    },
+    {
+      "cat": "player",
+      "feat": "item-use"
+    },
+    {
+      "cat": "player",
+      "feat": "one-click-claim"
+    },
+    {
+      "cat": "player",
+      "feat": "player-like"
+    },
+    {
+      "cat": "player",
+      "feat": "vip-daily"
+    },
+    {
+      "cat": "system",
+      "feat": "chat"
+    },
+    {
+      "cat": "system",
+      "feat": "hotkey"
+    },
+    {
+      "cat": "system",
+      "feat": "map"
+    }
+  ]
+}

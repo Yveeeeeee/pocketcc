@@ -1,0 +1,2340 @@
+[
+ {
+  "cmd": 9630,
+  "name": "HAPPY_GO_GET_WORLD_LIST",
+  "n": 684,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "activityId"
+  ],
+  "respKeys": [
+   "worldList"
+  ]
+ },
+ {
+  "cmd": 3103,
+  "name": "ACTIVITY_GET_SINGLE_INFO",
+  "n": 497,
+  "proto": "req:send",
+  "reqKeys": [
+   "id"
+  ],
+  "respKeys": [
+   "festivalIcon",
+   "extra2",
+   "atarget",
+   "timeType",
+   "para1",
+   "para2",
+   "para3",
+   "extra1",
+   "type",
+   "para4",
+   "para5",
+   "serverId",
+   "para6",
+   "id",
+   "type_para10",
+   "priority_change",
+   "delete_activity_item",
+   "BP_Gift_show",
+   "showUiType",
+   "rankReward",
+   "priority",
+   "bannerDes",
+   "condition",
+   "special_reward",
+   "isEndView",
+   "name",
+   "desc",
+   "abTest",
+   "rankType",
+   "rank_range",
+   "icon",
+   "BP_Gift_percent",
+   "cTime",
+   "jumpTo",
+   "siegeMonster",
+   "limitTime",
+   "switch_control",
+   "recharge",
+   "today",
+   "extra",
+   "tableInfoType",
+   "dynamic_icon",
+   "activity_bubble",
+   "festivalEntrance",
+   "type_para2",
+   "type_para1",
+   "type_para4",
+   "type_para3",
+   "radar_item",
+   "tableInfo",
+   "endtime",
+   "banner",
+   "begintime",
+   "bannerTittle",
+   "extra_display_hour",
+   "banner_vid",
+   "type_para9",
+   "type_para6",
+   "type_para5",
+   "type_para8",
+   "onoff",
+   "type_para7"
+  ]
+ },
+ {
+  "cmd": 4204,
+  "name": "SHOPPING_CAR_INFO",
+  "n": 363,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header",
+   "shoppingCarInfo"
+  ],
+  "respKeys": [
+   "header",
+   "shoppingCarInfo"
+  ]
+ },
+ {
+  "cmd": 905,
+  "name": "GET_MARCH_TIME",
+  "n": 276,
+  "proto": "req:send",
+  "reqKeys": [
+   "type",
+   "ownerx",
+   "ownery",
+   "x",
+   "y",
+   "heroList",
+   "speed",
+   "ownerRid",
+   "rid"
+  ],
+  "respKeys": [
+   "marchTime"
+  ]
+ },
+ {
+  "cmd": 1736,
+  "name": "CROSS_ARENA_GET_BATTLE_LOG",
+  "n": 258,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "logs"
+  ]
+ },
+ {
+  "cmd": 7101,
+  "name": "ALLIANCE_BEHEMOTH_LIST",
+  "n": 256,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "allianceBehemothList"
+  ]
+ },
+ {
+  "cmd": 1733,
+  "name": "CROSS_ARENA_GET_CHALEENGE_LIST",
+  "n": 126,
+  "proto": "req:send",
+  "reqKeys": [
+   "refresh"
+  ],
+  "respKeys": [
+   "score",
+   "rankArray",
+   "rank",
+   "theme",
+   "power",
+   "time"
+  ]
+ },
+ {
+  "cmd": 9628,
+  "name": "HAPPY_GO_BUILDING_DRAW",
+  "n": 114,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "activityId",
+   "instanceIdStr"
+  ],
+  "respKeys": [
+   "resultId",
+   "reward"
+  ]
+ },
+ {
+  "cmd": 4001,
+  "name": "GET_OPC_STATE",
+  "n": 76,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "question",
+   "emailState",
+   "banner",
+   "phoneState",
+   "discordBind"
+  ]
+ },
+ {
+  "cmd": 842,
+  "name": "GET_ACTIVITY_REWARD",
+  "n": 60,
+  "proto": "req:send",
+  "reqKeys": [
+   "aid",
+   "tid"
+  ],
+  "respKeys": [
+   "reward",
+   "rewardResult",
+   "bpType",
+   "guidePara",
+   "num",
+   "guideId",
+   "targetType",
+   "target2",
+   "point",
+   "target",
+   "target1",
+   "quality",
+   "tab",
+   "tableInfoType",
+   "id",
+   "state",
+   "key",
+   "order",
+   "desc"
+  ]
+ },
+ {
+  "cmd": 1148,
+  "name": "ALLIANCE_SCIENCE_INFO",
+  "n": 44,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "alDonateDailyHonor",
+   "alDiamondDonateNum"
+  ]
+ },
+ {
+  "cmd": 693,
+  "name": "SyncPushSwitch",
+  "n": 37,
+  "proto": "req:send",
+  "reqKeys": [
+   "pushSwitch"
+  ],
+  "respKeys": []
+ },
+ {
+  "cmd": 3570,
+  "name": "APPEARANCE_OPEN",
+  "n": 32,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "type"
+  ],
+  "respKeys": [
+   "type",
+   "appearanceList",
+   "putOnSpecId"
+  ]
+ },
+ {
+  "cmd": 1734,
+  "name": "CROSS_ARENA_ATTACK",
+  "n": 30,
+  "proto": "req:send",
+  "reqKeys": [
+   "list",
+   "index"
+  ],
+  "respKeys": [
+   "battle",
+   "reward",
+   "schange",
+   "score",
+   "sW",
+   "oW",
+   "rank",
+   "oPI",
+   "time",
+   "isWin",
+   "rchange"
+  ]
+ },
+ {
+  "cmd": 303,
+  "name": "GET_DAILY_QUEST_REWARD",
+  "n": 30,
+  "proto": "req:send",
+  "reqKeys": [
+   "questId"
+  ],
+  "respKeys": [
+   "dailyQuestDelId",
+   "reward",
+   "box3",
+   "box4",
+   "box1",
+   "box2",
+   "dailyQuestFinishCount",
+   "newDailyQuest"
+  ]
+ },
+ {
+  "cmd": 1642,
+  "name": "ACTIVITY_GET_SCORE_REWARD",
+  "n": 30,
+  "proto": "req:send",
+  "reqKeys": [
+   "id",
+   "score",
+   "adv"
+  ],
+  "respKeys": [
+   "chips",
+   "resource",
+   "goldBrick",
+   "hero",
+   "hero_level_star",
+   "giftExp",
+   "giftKey",
+   "hero_level_star_split",
+   "build",
+   "enigmaBeast",
+   "armys",
+   "exp",
+   "items",
+   "herosplit",
+   "energy"
+  ]
+ },
+ {
+  "cmd": 733,
+  "name": "GET_BULLION_INFO",
+  "n": 25,
+  "proto": "req:send",
+  "reqKeys": [
+   "moneyType"
+  ],
+  "respKeys": [
+   "payAmountInfo",
+   "defaultMoneyType",
+   "amountInfo",
+   "canJump2",
+   "canJump"
+  ]
+ },
+ {
+  "cmd": 1070,
+  "name": "WORLDSITE_RECOMMOND",
+  "n": 25,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "recommend",
+   "armys",
+   "items"
+  ]
+ },
+ {
+  "cmd": 1123,
+  "name": "ALLIANCE_GET_MEMBER_RANK_LIST",
+  "n": 25,
+  "proto": "req:send",
+  "reqKeys": [
+   "allianceId",
+   "start",
+   "end",
+   "type"
+  ],
+  "respKeys": [
+   "ranks",
+   "myRank"
+  ]
+ },
+ {
+  "cmd": 1021,
+  "name": "GetRefugee",
+  "n": 24,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "points"
+  ]
+ },
+ {
+  "cmd": 6471,
+  "name": "ESCORT_TRUCK_REFRESH",
+  "n": 24,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "funcType",
+   "truckPos",
+   "init"
+  ],
+  "respKeys": [
+   "funcType",
+   "refreshFreeNumLeft",
+   "truck"
+  ]
+ },
+ {
+  "cmd": 1154,
+  "name": "ALLIANCE_GET_TERRITORY",
+  "n": 22,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "infos"
+  ]
+ },
+ {
+  "cmd": 1004,
+  "name": "GET_WORLD_SITE_DATA",
+  "n": 22,
+  "proto": "req:send",
+  "reqKeys": [
+   "worldId"
+  ],
+  "respKeys": [
+   "worldId",
+   "worldWonders"
+  ]
+ },
+ {
+  "cmd": 1024,
+  "name": "GET_AIRDROP_INFO",
+  "n": 22,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "next",
+   "round",
+   "start",
+   "end"
+  ]
+ },
+ {
+  "cmd": 883,
+  "name": "GET_MY_HEADFRAMES",
+  "n": 22,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "headframe",
+   "headframeId",
+   "effectiveIds"
+  ]
+ },
+ {
+  "cmd": 1347,
+  "name": "ActivityCalendarGetData",
+  "n": 22,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "alist",
+   "rP"
+  ]
+ },
+ {
+  "cmd": 6470,
+  "name": "ESCORT_TRUCK_OPEN",
+  "n": 21,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "funcType"
+  ],
+  "respKeys": [
+   "funcType",
+   "escortNum",
+   "serverIds",
+   "lootNum",
+   "truckList"
+  ]
+ },
+ {
+  "cmd": 1777,
+  "name": "ACTIVITY_GET_ALL_SCORE_REWARD",
+  "n": 21,
+  "proto": "req:send",
+  "reqKeys": [
+   "id"
+  ],
+  "respKeys": [
+   "chips",
+   "resource",
+   "goldBrick",
+   "hero",
+   "hero_level_star",
+   "giftExp",
+   "giftKey",
+   "hero_level_star_split",
+   "build",
+   "enigmaBeast",
+   "armys",
+   "exp",
+   "items",
+   "herosplit",
+   "energy"
+  ]
+ },
+ {
+  "cmd": 446,
+  "name": "GET_ISLE_DATA",
+  "n": 19,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "pTotal",
+   "point",
+   "armyInfo",
+   "rTime",
+   "path",
+   "pNow",
+   "maxPassChapterId",
+   "state",
+   "buffs",
+   "cNow",
+   "items",
+   "fNow",
+   "info"
+  ]
+ },
+ {
+  "cmd": 793,
+  "name": "INTEGRAL_DATA",
+  "n": 19,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "spec"
+  ]
+ },
+ {
+  "cmd": 938,
+  "name": "MAIL_nUnreadCount_Now",
+  "n": 19,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "5_unread",
+   "6_unread",
+   "all_unread",
+   "1_24",
+   "1_unread",
+   "2_unread",
+   "1_max",
+   "4_18",
+   "7_unread",
+   "3_unread",
+   "4_unread",
+   "4_10",
+   "4_13",
+   "2_unreward",
+   "all",
+   "3_max",
+   "3_1",
+   "3_2",
+   "1_9",
+   "3_19",
+   "5_6",
+   "19_unread",
+   "4_20",
+   "3_14",
+   "24_unread",
+   "3_unreward",
+   "2_max",
+   "22_unread",
+   "7_unreward",
+   "4_unreward",
+   "2_15",
+   "1_unreward",
+   "5_max",
+   "6_11",
+   "4_max",
+   "3_21",
+   "6_12",
+   "3_22",
+   "6_17",
+   "6_16",
+   "4_3",
+   "4_5",
+   "4_8",
+   "5_unreward",
+   "6_7",
+   "7_max",
+   "2_23",
+   "6_unreward",
+   "23_unread",
+   "6_max"
+  ]
+ },
+ {
+  "cmd": 3140,
+  "name": "ACTIVITY_GET_ALL_TASK_REWARD",
+  "n": 18,
+  "proto": "req:send",
+  "reqKeys": [
+   "activityId",
+   "targetIds"
+  ],
+  "respKeys": [
+   "targetArr",
+   "key",
+   "rewards"
+  ]
+ },
+ {
+  "cmd": 862,
+  "name": "HERO_RECRUIT",
+  "n": 18,
+  "proto": "req:send",
+  "reqKeys": [
+   "extractId",
+   "num",
+   "useDiamond",
+   "isFree",
+   "useHaveNum"
+  ],
+  "respKeys": [
+   "rewards"
+  ]
+ },
+ {
+  "cmd": 1661,
+  "name": "ARENA_PVE_MAIN_REQUEST",
+  "n": 17,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "rankArray",
+   "time"
+  ]
+ },
+ {
+  "cmd": 1170,
+  "name": "GetAllianceExchangesByTypeHandlerNew",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "allianceExchanges"
+  ]
+ },
+ {
+  "cmd": 1197,
+  "name": "GET_ALLIANCE_SKILL",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "stateArr"
+  ]
+ },
+ {
+  "cmd": 1200,
+  "name": "ALLIANCE_Assemblys",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "assault",
+   "covering"
+  ]
+ },
+ {
+  "cmd": 9972,
+  "name": "GET_WONDER_LOCAL_WAR_TAB_INFO",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "items",
+   "hasWonderWar"
+  ]
+ },
+ {
+  "cmd": 1210,
+  "name": "ALLIANCE_AssemblyBattleRecored",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "recordList"
+  ]
+ },
+ {
+  "cmd": 1207,
+  "name": "ALLIANCE_Assistances",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "member"
+  ]
+ },
+ {
+  "cmd": 1209,
+  "name": "ALLIANCE_AssistanceRecored",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "reinforceList"
+  ]
+ },
+ {
+  "cmd": 1318,
+  "name": "GET_LEARN_TALENT_DATA",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "endowments",
+   "endowmentStudy",
+   "reset",
+   "nextRecoverMoraleTs"
+  ]
+ },
+ {
+  "cmd": 431,
+  "name": "GET_ISLAND_DATA",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "cur",
+   "dayRefreshTime",
+   "monthRefreshTime",
+   "refreshTime",
+   "floor",
+   "items",
+   "weekRefreshTime",
+   "point"
+  ]
+ },
+ {
+  "cmd": 671,
+  "name": "CHAT_CONNECT",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "rooms",
+   "translateUrl",
+   "success",
+   "speedupUrl",
+   "topInfo",
+   "gateway",
+   "token"
+  ]
+ },
+ {
+  "cmd": 128,
+  "name": "Get_BuildBoxesData",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "buildboxs"
+  ]
+ },
+ {
+  "cmd": 861,
+  "name": "HERO_GET_DATA",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "heroSkillFreeEndTime",
+   "heroPk2Today",
+   "heroPriorBeginTime",
+   "effectiveHeroIds",
+   "heroPkEliteNum",
+   "heroPriorEndTime",
+   "heroPk1FreeEndTime",
+   "heroPriorPeriodTodayNum",
+   "heroPk2FreeEndTime",
+   "heroEliteNum",
+   "collectedArr",
+   "heroPriorNum",
+   "heroSkillLotteryTodayNum",
+   "hero1FreeEndTime",
+   "hero2Num",
+   "heroSkillFreeTodayNum",
+   "heroPk2Num",
+   "hero1Today",
+   "heroSkins",
+   "list",
+   "heroStateList",
+   "heroPriorFreeEndTime",
+   "heroSuperRecruit",
+   "heroPk1Today",
+   "hero1FreeTodayNum",
+   "hero2FreeEndTime",
+   "hero2Today",
+   "heroPk1FreeTodayNum"
+  ]
+ },
+ {
+  "cmd": 2030,
+  "name": "GET_HERO_SWITCH_DATA",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "info"
+  ]
+ },
+ {
+  "cmd": 7341,
+  "name": "GET_RELIC_PILLAR_PVE_INFO",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header",
+   "getRelicPillarPveInfo"
+  ],
+  "respKeys": [
+   "header",
+   "getRelicPillarPveInfo"
+  ]
+ },
+ {
+  "cmd": 7301,
+  "name": "WORLD_MODIFY_GET_INFO",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "worldModifyGetInfo"
+  ]
+ },
+ {
+  "cmd": 741,
+  "name": "LIMITED_TIME_OFFER_SCORE_INFO",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "exchangeList"
+  ]
+ },
+ {
+  "cmd": 5501,
+  "name": "MECHA_GET_ALL",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "skins",
+   "mechas",
+   "chips",
+   "expChipBox",
+   "parts",
+   "schemes",
+   "showMecha"
+  ]
+ },
+ {
+  "cmd": 4787,
+  "name": "GET_USER_EMOTION",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "getUserEmotion"
+  ]
+ },
+ {
+  "cmd": 2035,
+  "name": "REQUEST_HERO_VIDEO_REWARD_LIST",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "heroIds"
+  ]
+ },
+ {
+  "cmd": 953,
+  "name": "ALLIANCE_PVP",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "chatBox",
+   "usedBoxId",
+   "effectIds",
+   "officalBoxId",
+   "collectIds"
+  ]
+ },
+ {
+  "cmd": 1768,
+  "name": "ELEMENT_SCIENCE_INFO",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "elementScience",
+   "elementArmy"
+  ]
+ },
+ {
+  "cmd": 700,
+  "name": "GET_SERVER_EXCHANGE",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [
+   "exchangeConfigVer"
+  ],
+  "respKeys": [
+   "exchangeConfig",
+   "rewardConfig",
+   "exchangeConfigVer",
+   "currencyConfig",
+   "t47",
+   "exchangePlatformPayIDConfig",
+   "t49",
+   "priceConfig",
+   "exchange",
+   "t94"
+  ]
+ },
+ {
+  "cmd": 740,
+  "name": "LIMITED_TIME_OFFER_SCORE_OPNE",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "isOpen"
+  ]
+ },
+ {
+  "cmd": 82,
+  "name": "LOGIN_OVER",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": []
+ },
+ {
+  "cmd": 1143,
+  "name": "ALLIANCE_GET_SCIENCE",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "scs"
+  ]
+ },
+ {
+  "cmd": 1171,
+  "name": "Get_Alliance_Chat_Reward_List",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "list"
+  ]
+ },
+ {
+  "cmd": 5014,
+  "name": "GET_ALLIANCE_GIFT_INFO",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "alDailyNGiftCnt",
+   "giftLevel",
+   "typeNumMap",
+   "alGiftRewards",
+   "giftExp",
+   "alDailyNGiftCntRefTime",
+   "giftKey"
+  ]
+ },
+ {
+  "cmd": 312,
+  "name": "GET_QUEST_DATA",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "quests"
+  ]
+ },
+ {
+  "cmd": 6010,
+  "name": "BEHEMOTH_GET_STAGE_INFO",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "type"
+  ]
+ },
+ {
+  "cmd": 836,
+  "name": "GET_ShakeMoneyTreeData",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "moneyTreeCritPoint",
+   "nowBaseCoin",
+   "moneyTreeUseFreeTime",
+   "moneyTreeUseBuyTime",
+   "treeSwitch"
+  ]
+ },
+ {
+  "cmd": 1801,
+  "name": "MONEY_TREE_INFO_V1",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "mTUBTV1",
+   "mTUFTV1"
+  ]
+ },
+ {
+  "cmd": 1036,
+  "name": "GET_THRONE_BATTLE_VOTE_DATA",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "uid",
+   "dIndex",
+   "timeIndex",
+   "func",
+   "choiceEnded",
+   "type",
+   "vote",
+   "choiceStartTime",
+   "choiceEndTime"
+  ]
+ },
+ {
+  "cmd": 1050,
+  "name": "GET_VOTE_TIME_DATA",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [
+   "func"
+  ],
+  "respKeys": [
+   "next",
+   "uid",
+   "st",
+   "dIndex",
+   "timeIndex",
+   "func",
+   "choiceEnded",
+   "type",
+   "vote",
+   "choiceStartTime",
+   "choiceEndTime",
+   "et"
+  ]
+ },
+ {
+  "cmd": 1398,
+  "name": "ProductionListGet",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "making",
+   "unlock"
+  ]
+ },
+ {
+  "cmd": 930,
+  "name": "GET_GAME_NOTICE",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "systemNotices",
+   "userVoteIds"
+  ]
+ },
+ {
+  "cmd": 1379,
+  "name": "Get_Treasure_Theme_Data",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "treasureThemes"
+  ]
+ },
+ {
+  "cmd": 1702,
+  "name": "GET_DECORATION_SUITS",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "decorationSuits"
+  ]
+ },
+ {
+  "cmd": 1673,
+  "name": "King_Mark_Get",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": []
+ },
+ {
+  "cmd": 1740,
+  "name": "GET_HERO_BOND_INFO",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "heroBonds"
+  ]
+ },
+ {
+  "cmd": 1748,
+  "name": "WORLDEMOJI_GET",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "result"
+  ]
+ },
+ {
+  "cmd": 1742,
+  "name": "GET_TRANSPORT_EFFECT_DATA",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "useId",
+   "effectiveMoveCityEffectIds",
+   "list",
+   "collectedArr"
+  ]
+ },
+ {
+  "cmd": 854,
+  "name": "GET_MY_CASTLE_FACE",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "effectiveSkinIds",
+   "useId",
+   "useSpecial",
+   "list",
+   "hSpecial",
+   "collectedArr",
+   "hSkinId"
+  ]
+ },
+ {
+  "cmd": 4128,
+  "name": "Get_Building_Skill_Data",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "ret"
+  ]
+ },
+ {
+  "cmd": 4135,
+  "name": "GET_EMPIRE_TREASURE_RANK_INFOS",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "allReceived"
+  ]
+ },
+ {
+  "cmd": 1658,
+  "name": "GET_WORLD_SERVER_BRIEFING",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "canBeginnerTransfer",
+   "canView",
+   "serverLists",
+   "canTransferOut",
+   "cId",
+   "e_cId"
+  ]
+ },
+ {
+  "cmd": 1196,
+  "name": "Get_Alliance_Free_Zone_Data",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "freeMoveCity"
+  ]
+ },
+ {
+  "cmd": 508,
+  "name": "GetCrossFriend",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "otherFriendRequests",
+   "friends"
+  ]
+ },
+ {
+  "cmd": 3518,
+  "name": "RADAR_STORY",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "storyIds",
+   "isRadarStoryOpen",
+   "behindStoryOpen"
+  ]
+ },
+ {
+  "cmd": 4162,
+  "name": "GET_SECRET_WEAPON_INFO",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "getSecretWeaponInfo"
+  ]
+ },
+ {
+  "cmd": 4165,
+  "name": "GET_SECRET_WEAPON_TASK_INFO",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "getSecretWeaponTaskInfo"
+  ]
+ },
+ {
+  "cmd": 2015,
+  "name": "POWER_GET_DETAIL",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "decorationMaxPower",
+   "careerMaxPower",
+   "power",
+   "reachRewardId",
+   "maxPower"
+  ]
+ },
+ {
+  "cmd": 6452,
+  "name": "ALL_HERO_EQUIPS",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "allHeroEquips"
+  ]
+ },
+ {
+  "cmd": 6459,
+  "name": "HERO_EQUIP_SCHEMES",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "heroEquipSchemes"
+  ]
+ },
+ {
+  "cmd": 6465,
+  "name": "HERO_EQUIP_INFO",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "heroEquipInfo"
+  ]
+ },
+ {
+  "cmd": 7501,
+  "name": "CROSS_TREASURE_INFO",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "crossTreasureInfo"
+  ]
+ },
+ {
+  "cmd": 7579,
+  "name": "CROSS_TREASURE_GRAIL_INFOS",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "crossTreasureGrailInfos"
+  ]
+ },
+ {
+  "cmd": 4187,
+  "name": "GET_GLORIOUS_WORLD_TRAINING",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header",
+   "getGloriousWorldTraining"
+  ],
+  "respKeys": [
+   "header",
+   "getGloriousWorldTraining"
+  ]
+ },
+ {
+  "cmd": 4179,
+  "name": "GET_THOR_WORLD_SCIENCE",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "getThorWorldScience"
+  ]
+ },
+ {
+  "cmd": 858,
+  "name": "GET_MY_ARMYLINE_FACE",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "effectiveSkinIds",
+   "exhibition",
+   "useId",
+   "rewardMilestones",
+   "list",
+   "collectedArr"
+  ]
+ },
+ {
+  "cmd": 6759,
+  "name": "Home_Get_Player_Attack_Log",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "list"
+  ]
+ },
+ {
+  "cmd": 7611,
+  "name": "CROSS_ALLIANCE_ROYAL_OPEN",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "activityId"
+  ],
+  "respKeys": [
+   "royalGainNum",
+   "royalList",
+   "activityId"
+  ]
+ },
+ {
+  "cmd": 1484,
+  "name": "EC_STRONGEST_LEADER_COMPETITION",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "ret"
+  ]
+ },
+ {
+  "cmd": 6500,
+  "name": "FUNCTION_REMIND_GET_INFO",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "infos"
+  ]
+ },
+ {
+  "cmd": 9961,
+  "name": "NOTICE_BOARD_GET_INFO",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "infos"
+  ]
+ },
+ {
+  "cmd": 6514,
+  "name": "AUTO_HUNT_GET_INFO",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "maxSearchDis",
+   "injuredRatio",
+   "endTimeSecs",
+   "energyItems",
+   "autoHuntMarchs",
+   "rallyMinutes",
+   "energySwitch"
+  ]
+ },
+ {
+  "cmd": 9879,
+  "name": "GOLD_BRICK_GET_RATE_CFG",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "moneyType"
+  ],
+  "respKeys": [
+   "rateMap",
+   "endTimeMilli"
+  ]
+ },
+ {
+  "cmd": 9882,
+  "name": "GET_ALL_COLLECTION_INFO",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "collectionMap"
+  ]
+ },
+ {
+  "cmd": 269,
+  "name": "ALLIANCE_COMMAND_V2_GET_BUBBLE",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "unread",
+   "latestId"
+  ]
+ },
+ {
+  "cmd": 5643,
+  "name": "MECHA_BATTLE_GET_INFO",
+  "n": 16,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header",
+   "mechaBattleGetInfo"
+  ],
+  "respKeys": [
+   "header",
+   "mechaBattleGetInfo"
+  ]
+ },
+ {
+  "cmd": 954,
+  "name": "GET_CHAT_PUSH_LIST",
+  "n": 16,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "beginSecsTime",
+   "channel"
+  ],
+  "respKeys": [
+   "infos"
+  ]
+ },
+ {
+  "cmd": 944,
+  "name": "ChatGroupGetList",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "groups"
+  ]
+ },
+ {
+  "cmd": 1339,
+  "name": "FIND_MOD",
+  "n": 16,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "uid",
+   "playerInfo"
+  ]
+ },
+ {
+  "cmd": 1061,
+  "name": "RegisterSystemPush",
+  "n": 15,
+  "proto": "req:send",
+  "reqKeys": [
+   "id"
+  ],
+  "respKeys": []
+ },
+ {
+  "cmd": 6481,
+  "name": "ESCORT_TRUCK_GET_REWARD",
+  "n": 15,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "funcType",
+   "truckPos"
+  ],
+  "respKeys": [
+   "funcType",
+   "truckPos",
+   "rewardResult"
+  ]
+ },
+ {
+  "cmd": 9032,
+  "name": "LKM_GET_RED",
+  "n": 13,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "matchStartTimeSec",
+   "matchEndTimeSec",
+   "previewBeginSecsTime",
+   "recruitBeginSecsTime",
+   "activityBeginSecsTime",
+   "settleBeginSecsTime",
+   "endTimeSecsTime",
+   "competitionInfos",
+   "red"
+  ]
+ },
+ {
+  "cmd": 933,
+  "name": "MAIL_nGetGroupList",
+  "n": 13,
+  "proto": "req:send",
+  "reqKeys": [
+   "mailGroupType",
+   "mailId",
+   "sendTime",
+   "limitCount"
+  ],
+  "respKeys": [
+   "mails",
+   "mailGroupType"
+  ]
+ },
+ {
+  "cmd": 1083,
+  "name": "GET_MIX_TERRITORY_INFO",
+  "n": 12,
+  "proto": "req:send",
+  "reqKeys": [
+   "time",
+   "k"
+  ],
+  "respKeys": [
+   "time",
+   "serverId",
+   "territory"
+  ]
+ },
+ {
+  "cmd": 1001,
+  "name": "GET_TERRITORY_INFO",
+  "n": 12,
+  "proto": "req:send",
+  "reqKeys": [
+   "x",
+   "y",
+   "k",
+   "width",
+   "height"
+  ],
+  "respKeys": [
+   "viewLevel",
+   "x",
+   "width",
+   "y",
+   "serverId",
+   "infos",
+   "height"
+  ]
+ },
+ {
+  "cmd": 6001,
+  "name": "GET_BEHEMOTH_WORLD_INFO",
+  "n": 12,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header",
+   "getBehemothWorldInfo"
+  ],
+  "respKeys": [
+   "header",
+   "getBehemothWorldInfo"
+  ]
+ },
+ {
+  "cmd": 9625,
+  "name": "HAPPY_GO_GET_LIKE_PANEL",
+  "n": 12,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "activityId"
+  ],
+  "respKeys": [
+   "luckyUserList",
+   "luckyNum",
+   "drawUserList",
+   "drawNum"
+  ]
+ },
+ {
+  "cmd": 304,
+  "name": "GET_DAILY_QUEST_BOX_REWARD",
+  "n": 12,
+  "proto": "req:send",
+  "reqKeys": [
+   "boxId"
+  ],
+  "respKeys": [
+   "reward",
+   "boxId",
+   "status"
+  ]
+ },
+ {
+  "cmd": 7423,
+  "name": "MINE_CAVE_SHARE_HELP",
+  "n": 12,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "id"
+  ],
+  "respKeys": [
+   "isOk"
+  ]
+ },
+ {
+  "cmd": 1138,
+  "name": "ALLIANCE_GET_HELPLIST",
+  "n": 11,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "alhtdcnt",
+   "assistArr",
+   "alhdhonor",
+   "selfCoinHelp"
+  ]
+ },
+ {
+  "cmd": 1149,
+  "name": "ALLIANCE_SHOP",
+  "n": 11,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "new",
+   "end_time",
+   "items"
+  ]
+ },
+ {
+  "cmd": 228,
+  "name": "GET_ARMY_EQUIP_GROUP",
+  "n": 11,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "armyEquips",
+   "nowIdx"
+  ]
+ },
+ {
+  "cmd": 6472,
+  "name": "ESCORT_TRUCK_ESCORT",
+  "n": 10,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "funcType",
+   "truckPos",
+   "troop"
+  ],
+  "respKeys": [
+   "funcType",
+   "escortNum",
+   "truck"
+  ]
+ },
+ {
+  "cmd": 7503,
+  "name": "CROSS_TREASURE_SERVER_INFO",
+  "n": 9,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header"
+  ],
+  "respKeys": [
+   "header",
+   "crossTreasureServerInfo"
+  ]
+ },
+ {
+  "cmd": 756,
+  "name": "ACTIVITY_REVERSECARD_DATA",
+  "n": 9,
+  "proto": "req:send",
+  "reqKeys": [
+   "id"
+  ],
+  "respKeys": [
+   "turn_card_log",
+   "user_turn_card"
+  ]
+ },
+ {
+  "cmd": 1731,
+  "name": "CROSS_ARENA_MAIN_INFO",
+  "n": 9,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "score",
+   "df",
+   "headFrameId",
+   "rankArray",
+   "nextTime",
+   "rank",
+   "themeId",
+   "theme",
+   "power",
+   "endTime",
+   "time"
+  ]
+ },
+ {
+  "cmd": 1664,
+  "name": "ARENA_PVE_RECORD_LOG",
+  "n": 9,
+  "proto": "req:send",
+  "reqKeys": [
+   "type"
+  ],
+  "respKeys": [
+   "logs"
+  ]
+ },
+ {
+  "cmd": 3101,
+  "name": "Activity_Baking_Item_Exchange",
+  "n": 9,
+  "proto": "req:send",
+  "reqKeys": [
+   "aid",
+   "tid",
+   "num"
+  ],
+  "respKeys": [
+   "reward"
+  ]
+ },
+ {
+  "cmd": 3963,
+  "name": "DECORATION_CONTENT_SHOP_GET_INFO",
+  "n": 8,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header",
+   "decorationContentShopGetInfo"
+  ],
+  "respKeys": [
+   "header",
+   "decorationContentShopGetInfo"
+  ]
+ },
+ {
+  "cmd": 6485,
+  "name": "ESCORT_TRUCK_GET_INFO",
+  "n": 8,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "funcType",
+   "truckId"
+  ],
+  "respKeys": [
+   "truckId",
+   "truckView"
+  ]
+ },
+ {
+  "cmd": 909,
+  "name": "GET_PLAYER_POINT",
+  "n": 6,
+  "proto": "req:send",
+  "reqKeys": [
+   "targetId"
+  ],
+  "respKeys": [
+   "like",
+   "point"
+  ]
+ },
+ {
+  "cmd": 4394,
+  "name": "CONQUEROR2025_WASTELAND_SNOW_FIGHT_POINT_FLOOR",
+  "n": 6,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "id"
+  ],
+  "respKeys": []
+ },
+ {
+  "cmd": 449,
+  "name": "ISLE_RESET",
+  "n": 6,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "pTotal",
+   "point",
+   "armyInfo",
+   "rTime",
+   "path",
+   "pNow",
+   "maxPassChapterId",
+   "state",
+   "buffs",
+   "cNow",
+   "items",
+   "fNow",
+   "info"
+  ]
+ },
+ {
+  "cmd": 445,
+  "name": "ISLE_SWEEP",
+  "n": 6,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "rewardResult",
+   "pTotal",
+   "point",
+   "addPoint",
+   "rTime",
+   "path",
+   "pNow",
+   "maxPassChapterId",
+   "state",
+   "buffs",
+   "cNow",
+   "items",
+   "fNow"
+  ]
+ },
+ {
+  "cmd": 847,
+  "name": "GET_USER_SERVERLIST",
+  "n": 6,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": []
+ },
+ {
+  "cmd": 256,
+  "name": "ALLIANCE_COMMAND_V2_GET_LIST",
+  "n": 5,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "commandArr",
+   "unread"
+  ]
+ },
+ {
+  "cmd": 734,
+  "name": "BULLION_PRICE_REPORT",
+  "n": 5,
+  "proto": "req:send",
+  "reqKeys": [
+   "data"
+  ],
+  "respKeys": [
+   "status"
+  ]
+ },
+ {
+  "cmd": 1517,
+  "name": "GET_AIHELP_UNREAD",
+  "n": 5,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "unread"
+  ]
+ },
+ {
+  "cmd": 1000,
+  "name": "LEAVE_WORLDMAP",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": []
+ },
+ {
+  "cmd": 7588,
+  "name": "CS_HUNT_GRIAL_MSG",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "logs"
+  ]
+ },
+ {
+  "cmd": 917,
+  "name": "getBossInfo",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": []
+ },
+ {
+  "cmd": 180,
+  "name": "BATCH_BUILD_ORDER",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "ids",
+   "posList"
+  ],
+  "respKeys": [
+   "finishNowNum",
+   "num",
+   "trainingNum"
+  ]
+ },
+ {
+  "cmd": 1062,
+  "name": "UnregisterSystemPush",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "id"
+  ],
+  "respKeys": []
+ },
+ {
+  "cmd": 1767,
+  "name": "HERO_USE_ACTIVE_SKILL",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "heroId"
+  ],
+  "respKeys": [
+   "ret"
+  ]
+ },
+ {
+  "cmd": 750,
+  "name": "GET_TIMECARD_REWARD",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "cardId"
+  ],
+  "respKeys": [
+   "chips",
+   "resource",
+   "goldBrick",
+   "hero",
+   "hero_level_star",
+   "giftExp",
+   "giftKey",
+   "hero_level_star_split",
+   "build",
+   "enigmaBeast",
+   "armys",
+   "exp",
+   "items",
+   "herosplit",
+   "energy"
+  ]
+ },
+ {
+  "cmd": 742,
+  "name": "LIMITED_TIME_OFFER_SCORE_FREE_REWARD",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "ret",
+   "reward"
+  ]
+ },
+ {
+  "cmd": 846,
+  "name": "GET_SHAREBOX_ACTIVITY_REWARD",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "aid",
+   "tid",
+   "type"
+  ],
+  "respKeys": [
+   "reward",
+   "num",
+   "state",
+   "aid",
+   "tid",
+   "key"
+  ]
+ },
+ {
+  "cmd": 1802,
+  "name": "MONEY_TREE_CLICK_V1",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "mTUBTV1",
+   "mTUFTV1",
+   "nowBaseCoin"
+  ]
+ },
+ {
+  "cmd": 3227,
+  "name": "NBATTLE_ARENA_PVE_NEW_MORE_ATTACK",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "armyListNew",
+   "heroList",
+   "type",
+   "challenge",
+   "formation",
+   "formationV2",
+   "num"
+  ],
+  "respKeys": [
+   "battle",
+   "list",
+   "type"
+  ]
+ },
+ {
+  "cmd": 1020,
+  "name": "THRONE_KING_GIFT",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "reward"
+  ]
+ },
+ {
+  "cmd": 1634,
+  "name": "Adventure_Sweep_Reward",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "rewardResult",
+   "free_rapid_collect_idle",
+   "rcidle",
+   "commonResult"
+  ]
+ },
+ {
+  "cmd": 1577,
+  "name": "ENIGMA_BEAST_BREEDING_MAIN_INFO",
+  "n": 3,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "uid"
+  ],
+  "respKeys": [
+   "info",
+   "breedingTodayCnt",
+   "breedingTodayHelpCnt",
+   "breedingBuyMaxCnt",
+   "helpBornRewardCnt"
+  ]
+ },
+ {
+  "cmd": 3517,
+  "name": "RadarStrength",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "sign",
+   "signStrengthNum"
+  ]
+ },
+ {
+  "cmd": 1633,
+  "name": "Adventure_Reward",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [],
+  "respKeys": [
+   "rewardResult",
+   "userIdle",
+   "commonResult"
+  ]
+ },
+ {
+  "cmd": 1409,
+  "name": "ACTIVITY_RECHARGE_SCORE_SHOP_INFO",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "aid"
+  ],
+  "respKeys": [
+   "totalPayNum",
+   "baseScore",
+   "rewards"
+  ]
+ },
+ {
+  "cmd": 4807,
+  "name": "ROLL_DISCOUNT_RECHARGE_SCORE_SHOP",
+  "n": 3,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header",
+   "rollDiscountRechargeScoreShop"
+  ],
+  "respKeys": [
+   "header",
+   "rollDiscountRechargeScoreShop"
+  ]
+ },
+ {
+  "cmd": 3630,
+  "name": "DECORATION_DRAW_ACTIVITY_DRAW",
+  "n": 3,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header",
+   "decorationDrawActivityDraw"
+  ],
+  "respKeys": [
+   "header",
+   "decorationDrawActivityDraw"
+  ]
+ },
+ {
+  "cmd": 1775,
+  "name": "ActivityMonthSignIn",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "activityID"
+  ],
+  "respKeys": [
+   "reward"
+  ]
+ },
+ {
+  "cmd": 101,
+  "name": "BUILD_ORDER",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "id",
+   "x",
+   "y"
+  ],
+  "respKeys": [
+   "building"
+  ]
+ },
+ {
+  "cmd": 243,
+  "name": "AUTO_MERGE_ALL_ARMY",
+  "n": 3,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "armyType",
+   "fixArmyTypesV2"
+  ],
+  "respKeys": [
+   "targetIds"
+  ]
+ },
+ {
+  "cmd": 1729,
+  "name": "CROSS_ARENA_CHALLANGE",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "index"
+  ],
+  "respKeys": []
+ },
+ {
+  "cmd": 936,
+  "name": "Mail_nReadedAllMails",
+  "n": 3,
+  "proto": "req:send",
+  "reqKeys": [
+   "group"
+  ],
+  "respKeys": [
+   "rewardResult",
+   "mailIds"
+  ]
+ },
+ {
+  "cmd": 9881,
+  "name": "GOLD_BRICK_GET_ONCE_TOKEN",
+  "n": 2,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "onceToken"
+  ]
+ },
+ {
+  "cmd": 9708,
+  "name": "GET_ALL_AD_MONTH_CARD_REWARD",
+  "n": 2,
+  "proto": "req:sendPBV2",
+  "reqKeys": [],
+  "respKeys": [
+   "adMonthCardWatchInfos",
+   "reward"
+  ]
+ },
+ {
+  "cmd": 7426,
+  "name": "MINE_CAVE_SHARE_GATHER",
+  "n": 2,
+  "proto": "req:sendPBV2",
+  "reqKeys": [
+   "id"
+  ],
+  "respKeys": [
+   "isOk"
+  ]
+ },
+ {
+  "cmd": 4203,
+  "name": "SHOPPING_CAR_BUY",
+  "n": 2,
+  "proto": "req:sendPB",
+  "reqKeys": [
+   "header",
+   "shoppingCarBuy"
+  ],
+  "respKeys": [
+   "header",
+   "shoppingCarBuy"
+  ]
+ }
+]

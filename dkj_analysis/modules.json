@@ -1,0 +1,289 @@
+[
+  {
+    "id": 1001,
+    "name": "introduce",
+    "text": "常用快捷功能",
+    "mid": 0,
+    "cat": ""
+  },
+  {
+    "id": 1002,
+    "name": "battleScene",
+    "text": "战斗场景管理",
+    "mid": 0,
+    "cat": "combat"
+  },
+  {
+    "id": 2000,
+    "name": "presetMarch",
+    "text": "预设编队管理",
+    "mid": 0,
+    "cat": "combat"
+  },
+  {
+    "id": 2001,
+    "name": "roleEngine",
+    "text": "搜索引擎管理",
+    "mid": 0,
+    "cat": ""
+  },
+  {
+    "id": 2002,
+    "name": "findPlayer",
+    "text": "查找玩家坐标",
+    "mid": 0,
+    "cat": ""
+  },
+  {
+    "id": 3002,
+    "name": "searchWorldMap",
+    "text": "战区搜索",
+    "mid": 0,
+    "cat": "combat"
+  },
+  {
+    "id": 3003,
+    "name": "attackMonster",
+    "text": "攻击黑暗敌军",
+    "mid": 3,
+    "cat": "combat"
+  },
+  {
+    "id": 3004,
+    "name": "createAssembly",
+    "text": "自动发起集结",
+    "mid": 3,
+    "cat": "combat"
+  },
+  {
+    "id": 3005,
+    "name": "helpRefugee",
+    "text": "自动拯救难民",
+    "mid": 3,
+    "cat": "combat"
+  },
+  {
+    "id": 3006,
+    "name": "joinAssembly",
+    "text": "自动加入集结",
+    "mid": 3,
+    "cat": "combat"
+  },
+  {
+    "id": 3007,
+    "name": "gatherResource",
+    "text": "自动采集资源",
+    "mid": 3,
+    "cat": "resource"
+  },
+  {
+    "id": 3008,
+    "name": "resourceTower",
+    "text": "建造资源设施",
+    "mid": 3,
+    "cat": "resource"
+  },
+  {
+    "id": 3009,
+    "name": "c8allianceTower",
+    "text": "建造堡垒电站",
+    "mid": 2,
+    "cat": "c8"
+  },
+  {
+    "id": 3010,
+    "name": "allianceBoss",
+    "text": "管理联盟机甲",
+    "mid": 3,
+    "cat": "alliance"
+  },
+  {
+    "id": 3000,
+    "name": "allianceRelic",
+    "text": "刷新联盟遗迹",
+    "mid": 1,
+    "cat": "alliance"
+  },
+  {
+    "id": 3011,
+    "name": "allianceMecha",
+    "text": "捐打联盟机甲",
+    "mid": 3,
+    "cat": "alliance"
+  },
+  {
+    "id": 3012,
+    "name": "relicItem",
+    "text": "领取遗迹道具",
+    "mid": 1,
+    "cat": "alliance"
+  },
+  {
+    "id": 3013,
+    "name": "worldBoss",
+    "text": "击败战争之源",
+    "mid": 1,
+    "cat": "combat"
+  },
+  {
+    "id": 3014,
+    "name": "c8worldBoss",
+    "text": "击败混乱之源",
+    "mid": 2,
+    "cat": "c8"
+  },
+  {
+    "id": 3015,
+    "name": "quickRepair",
+    "text": "自动修理士兵",
+    "mid": 4,
+    "cat": "combat"
+  },
+  {
+    "id": 3016,
+    "name": "avoidAttacked",
+    "text": "免受攻击保护",
+    "mid": 4,
+    "cat": "combat"
+  },
+  {
+    "id": 3054,
+    "name": "baseQueueInfo",
+    "text": "基地队列信息",
+    "mid": 4,
+    "cat": "combat"
+  },
+  {
+    "id": 3052,
+    "name": "fastAttack",
+    "text": "快速攻击",
+    "mid": 4,
+    "cat": "combat"
+  },
+  {
+    "id": 3018,
+    "name": "fastMarching",
+    "text": "快速建筑行军",
+    "mid": 4,
+    "cat": "combat"
+  },
+  {
+    "id": 3059,
+    "name": "superReinforce",
+    "text": "超级增援",
+    "mid": 4,
+    "cat": "combat"
+  },
+  {
+    "id": 3019,
+    "name": "strikeBack",
+    "text": "反击进攻基地",
+    "mid": 0,
+    "cat": ""
+  },
+  {
+    "id": 3020,
+    "name": "sustainAttack",
+    "text": "连续攻击建筑",
+    "mid": 4,
+    "cat": "combat"
+  },
+  {
+    "id": 3050,
+    "name": "sustainBuild",
+    "text": "连续建造",
+    "mid": 4,
+    "cat": "combat"
+  },
+  {
+    "id": 3053,
+    "name": "sustainPotionUse",
+    "text": "连续使用药剂",
+    "mid": 0,
+    "cat": "combat"
+  },
+  {
+    "id": 3021,
+    "name": "treasureShop",
+    "text": "宝藏商店道具",
+    "mid": 3,
+    "cat": "daily"
+  },
+  {
+    "id": 3022,
+    "name": "airdropActivity",
+    "text": "空投补给获得",
+    "mid": 1,
+    "cat": "activity"
+  },
+  {
+    "id": 3023,
+    "name": "c8arkFight",
+    "text": "方舟争夺活动",
+    "mid": 2,
+    "cat": "c8"
+  },
+  {
+    "id": 3024,
+    "name": "deepseaTreasure",
+    "text": "深海寻宝",
+    "mid": 3,
+    "cat": "activity"
+  },
+  {
+    "id": 3025,
+    "name": "dwarfMiner",
+    "text": "矿产大亨",
+    "mid": 3,
+    "cat": "activity"
+  },
+  {
+    "id": 3027,
+    "name": "c8treasureCar",
+    "text": "宝藏卡车信息",
+    "mid": 2,
+    "cat": "c8"
+  },
+  {
+    "id": 3057,
+    "name": "c8treasureIntercept",
+    "text": "宝藏卡车拦截",
+    "mid": 2,
+    "cat": "c8"
+  },
+  {
+    "id": 3056,
+    "name": "c8treasurePull",
+    "text": "宝藏拉车",
+    "mid": 2,
+    "cat": "c8"
+  },
+  {
+    "id": 3058,
+    "name": "c8tribeScienceDonate",
+    "text": "捐献部落科技",
+    "mid": 2,
+    "cat": "c8"
+  },
+  {
+    "id": 3028,
+    "name": "crossTreasure",
+    "text": "夺宝奇兵",
+    "mid": 1,
+    "cat": "activity"
+  },
+  {
+    "id": 3052,
+    "name": "treasureBoss",
+    "text": "宝藏守卫攻击",
+    "mid": 3,
+    "cat": "daily"
+  },
+  {
+    "id": 3030,
+    "name": "miscController",
+    "text": "其他更多活动",
+    "mid": 0,
+    "cat": ""
+  }
+]
